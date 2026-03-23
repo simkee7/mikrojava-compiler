@@ -1,0 +1,50 @@
+//document.querySelectorAll('video').forEach(v => { v.playbackRate = 1.7; })
+program Probni
+
+const int pi = 3;
+int x, arr[];
+char niz[];
+enum Boja { CRVENA, PLAVA }
+{
+	void main() int i, a, b, c; char g;{
+	
+		//i = 3;
+  		//if(i == 2 || i <= 3)
+  		//	if(i==3)
+  		//		print(5);
+  		//	else
+  		//		print(6);
+  		//else {
+  		//	if(i==3)
+  		//		print(7);
+  		//	else
+  		//		print(8);
+  		//}
+  		//print(eol);
+  		//a= Boja.CRVENA;
+  		//print(a);
+  		//print(eol);
+  		//for(a=0;a<5;a++){
+  		//	for(b=0;b<6;b++){
+  		//		if(b==3) continue;
+  		//		print(b);
+  		//	}
+  		//	print(a);
+	  	//	print(eol);
+  		//}
+  		i = 0;
+  		a = 5;
+  		do {
+            do{
+            	print(a);
+            	if(a==1) break;
+            	a--;
+            }while(a > 0);
+            i++;
+            print(i);
+            print(eol);
+        } while (i < 3);
+  		
+		
+	}
+}

@@ -1,0 +1,37 @@
+INFO  18:23:31,666 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  18:23:31,696 - #2 program
+INFO  18:23:31,696 - #47 Keske
+INFO  18:23:31,697 - #5 const
+INFO  18:23:31,698 - #47 int
+INFO  18:23:31,699 - #47 pi
+INFO  18:23:31,699 - #7 =
+INFO  18:23:31,699 - #45 3
+INFO  18:23:31,700 - #8 ,
+INFO  18:23:31,700 - #47 g
+INFO  18:23:31,701 - #7 =
+INFO  18:23:31,701 - #45 11
+INFO  18:23:31,701 - #6 ;
+INFO  18:23:31,701 - #47 int
+INFO  18:23:31,703 - #47 x
+INFO  18:23:31,704 - #6 ;
+INFO  18:23:31,704 - #47 char
+INFO  18:23:31,706 - #47 carr
+INFO  18:23:31,706 - #9 [
+INFO  18:23:31,706 - #10 ]
+INFO  18:23:31,706 - #6 ;
+INFO  18:23:31,706 - #11 enum
+INFO  18:23:31,707 - #47 Dani
+INFO  18:23:31,709 - #3 {
+INFO  18:23:31,709 - #47 PONEDELJAK
+INFO  18:23:31,709 - #8 ,
+INFO  18:23:31,709 - #47 UTORAK
+INFO  18:23:31,709 - #7 =
+INFO  18:23:31,709 - #45 5
+INFO  18:23:31,709 - #4 }
+INFO  18:23:31,710 - #11 enum
+INFO  18:23:31,711 - #47 Dani
+INFO  18:23:31,711 - #3 {
+INFO  18:23:31,711 - #4 }
+ERROR 18:23:31,711 - 
+Sintaksna greska na liniji 7
+ERROR 18:23:31,711 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 7

@@ -1,0 +1,30 @@
+INFO  14:43:05,115 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  14:43:05,166 - #2 program
+INFO  14:43:05,166 - #47 Keske
+INFO  14:43:05,166 - #5 const
+INFO  14:43:05,168 - #47 int
+INFO  14:43:05,168 - #47 pi
+INFO  14:43:05,168 - #7 =
+INFO  14:43:05,169 - #45 3
+INFO  14:43:05,169 - #8 ,
+INFO  14:43:05,169 - #47 g
+INFO  14:43:05,170 - #7 =
+INFO  14:43:05,170 - #45 11
+INFO  14:43:05,170 - #6 ;
+INFO  14:43:05,171 - #47 int
+INFO  14:43:05,172 - #47 x
+INFO  14:43:05,173 - #6 ;
+INFO  14:43:05,173 - #47 char
+INFO  14:43:05,174 - #47 carr
+INFO  14:43:05,174 - #9 [
+INFO  14:43:05,174 - #10 ]
+INFO  14:43:05,175 - #6 ;
+INFO  14:43:05,175 - #11 enum
+INFO  14:43:05,175 - #47 Dani
+INFO  14:43:05,182 - #3 {
+INFO  14:43:05,182 - #47 PONEDELJAK
+INFO  14:43:05,182 - #4 }
+INFO  14:43:05,183 - #6 ;
+ERROR 14:43:05,184 - 
+Sintaksna greska na liniji 6
+ERROR 14:43:05,184 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 6

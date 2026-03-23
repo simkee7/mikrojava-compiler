@@ -1,0 +1,94 @@
+INFO  11:02:50,558 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  11:02:50,591 - #2 program
+INFO  11:02:50,591 - #47 Keske
+INFO  11:02:50,591 - #5 const
+INFO  11:02:50,592 - #47 int
+INFO  11:02:50,592 - #47 pi
+INFO  11:02:50,592 - #7 =
+INFO  11:02:50,592 - #45 1
+INFO  11:02:50,592 - #6 ;
+INFO  11:02:50,594 - #5 const
+INFO  11:02:50,595 - #47 char
+INFO  11:02:50,595 - #47 c
+INFO  11:02:50,596 - #7 =
+INFO  11:02:50,596 - #48 b
+INFO  11:02:50,596 - #6 ;
+INFO  11:02:50,596 - #5 const
+INFO  11:02:50,596 - #47 bool
+INFO  11:02:50,596 - #47 b
+INFO  11:02:50,596 - #7 =
+INFO  11:02:50,596 - #46 0
+INFO  11:02:50,597 - #6 ;
+INFO  11:02:50,597 - #3 {
+INFO  11:02:50,597 - #14 void
+INFO  11:02:50,600 - #47 probni
+INFO  11:02:50,600 - #12 (
+INFO  11:02:50,600 - #13 )
+INFO  11:02:50,601 - #3 {
+INFO  11:02:50,601 - #4 }
+INFO  11:02:50,602 - #4 }
+INFO  11:02:50,604 - Program(
+ Keske
+  ConVarEnumDecList_const(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_const(
+        ConVarEnumDecList_e(
+        ) [ConVarEnumDecList_e]
+        ConDecList(
+          Type(
+           int
+          ) [Type]
+          ConDecl(
+           pi
+            Constant_number(
+             1
+            ) [Constant_number]
+          ) [ConDecl]
+          ConDeclMore_e(
+          ) [ConDeclMore_e]
+        ) [ConDecList]
+      ) [ConVarEnumDecList_const]
+      ConDecList(
+        Type(
+         char
+        ) [Type]
+        ConDecl(
+         c
+          Constant_character(
+           b
+          ) [Constant_character]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    ConDecList(
+      Type(
+       bool
+      ) [Type]
+      ConDecl(
+       b
+        Constant_bool(
+         0
+        ) [Constant_bool]
+      ) [ConDecl]
+      ConDeclMore_e(
+      ) [ConDeclMore_e]
+    ) [ConDecList]
+  ) [ConVarEnumDecList_const]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl_void(
+     probni
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_void]
+  ) [MethodDecList_more]
+) [Program]
+INFO  11:02:50,604 - =====================================================================
+INFO  11:02:50,604 - Parsiranje uspesno zavrseno!

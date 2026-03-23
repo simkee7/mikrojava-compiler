@@ -1,0 +1,154 @@
+INFO  18:27:51,708 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  18:27:51,753 - #2 program
+INFO  18:27:51,753 - #47 Probni
+INFO  18:27:51,753 - #5 const
+INFO  18:27:51,754 - #47 int
+INFO  18:27:51,754 - #47 pi
+INFO  18:27:51,755 - #7 =
+INFO  18:27:51,756 - #45 3
+INFO  18:27:51,756 - #6 ;
+INFO  18:27:51,757 - #3 {
+INFO  18:27:51,758 - #14 void
+INFO  18:27:51,759 - #47 main
+INFO  18:27:51,759 - #12 (
+INFO  18:27:51,759 - #13 )
+INFO  18:27:51,759 - #3 {
+INFO  18:27:51,760 - #47 int
+INFO  18:27:51,761 - #47 a
+ERROR 18:27:51,761 - 
+Sintaksna greska na liniji 9
+INFO  18:27:51,761 - #9 [
+INFO  18:27:51,762 - #10 ]
+INFO  18:27:51,762 - #6 ;
+INFO  18:27:51,763 - #47 a
+INFO  18:27:51,769 - #7 =
+INFO  18:27:51,769 - #29 new
+ERROR 18:27:51,773 - Oporavak od greske u DS. Linija: 13
+INFO  18:27:51,775 - #47 int
+INFO  18:27:51,775 - #9 [
+INFO  18:27:51,775 - #45 10
+INFO  18:27:51,775 - #10 ]
+INFO  18:27:51,776 - #6 ;
+INFO  18:27:51,776 - #21 print
+INFO  18:27:51,776 - #12 (
+INFO  18:27:51,776 - #47 a
+INFO  18:27:51,777 - #44 .
+INFO  18:27:51,777 - #41 length
+INFO  18:27:51,777 - #13 )
+INFO  18:27:51,777 - #6 ;
+INFO  18:27:51,777 - #4 }
+INFO  18:27:51,777 - #4 }
+INFO  18:27:51,782 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_const(
+    ConVarEnumDecList_e(
+    ) [ConVarEnumDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       pi
+        Constant_number(
+         3
+        ) [Constant_number]
+      ) [ConDecl]
+      ConDeclMore_e(
+      ) [ConDeclMore_e]
+    ) [ConDecList]
+  ) [ConVarEnumDecList_const]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_more(
+        StatementList_more(
+          StatementList_more(
+            StatementList_e(
+            ) [StatementList_e]
+            Statement_ds(
+              DesignatorStatement_error(
+              ) [DesignatorStatement_error]
+            ) [Statement_ds]
+          ) [StatementList_more]
+          Statement_ds(
+            DesignatorStatement_assign(
+              Designator_var(
+               a
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr_add(
+                AddExpr_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_new_array(
+                          Type(
+                           int
+                          ) [Type]
+                          Expr_add(
+                            AddExpr_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_n(
+                                     10
+                                    ) [FactorSub_n]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddExpr_term]
+                          ) [Expr_add]
+                        ) [FactorSub_new_array]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddExpr_term]
+              ) [Expr_add]
+            ) [DesignatorStatement_assign]
+          ) [Statement_ds]
+        ) [StatementList_more]
+        Statement_print1(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_var(
+                      Designator_length(
+                       a
+                      ) [Designator_length]
+                    ) [FactorSub_var]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  18:27:51,783 - =====================================================================
+ERROR 18:27:51,790 - Pristup nedefinisanoj promenljivoj: a na liniji 10
+ERROR 18:27:51,790 - Neadekvatna dodela vrednosti u promenljivu: noObj na liniji 10
+ERROR 18:27:51,790 - Nepoznati identifikator: a na liniji 11
+ERROR 18:27:51,790 - Print operacija ne int/char/bool izraza. na liniji 9
+INFO  18:27:51,791 - =====================================================================
+ERROR 18:27:51,791 - Parsiranje NIJE uspesno!

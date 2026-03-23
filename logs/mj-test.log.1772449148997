@@ -1,0 +1,199 @@
+INFO  11:58:45,636 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  11:58:45,685 - #2 program
+INFO  11:58:45,685 - #47 Probni
+INFO  11:58:45,685 - #5 const
+INFO  11:58:45,687 - #47 int
+INFO  11:58:45,687 - #47 pi
+INFO  11:58:45,687 - #7 =
+INFO  11:58:45,687 - #45 3
+INFO  11:58:45,688 - #6 ;
+INFO  11:58:45,689 - #47 int
+INFO  11:58:45,690 - #47 x
+INFO  11:58:45,690 - #8 ,
+INFO  11:58:45,690 - #47 y
+INFO  11:58:45,690 - #9 [
+INFO  11:58:45,691 - #10 ]
+INFO  11:58:45,691 - #6 ;
+INFO  11:58:45,693 - #3 {
+INFO  11:58:45,695 - #14 void
+INFO  11:58:45,697 - #47 main
+INFO  11:58:45,697 - #12 (
+INFO  11:58:45,697 - #13 )
+INFO  11:58:45,698 - #47 int
+INFO  11:58:45,699 - #47 a
+INFO  11:58:45,705 - #8 ,
+INFO  11:58:45,705 - #47 b
+INFO  11:58:45,705 - #6 ;
+INFO  11:58:45,705 - #47 char
+INFO  11:58:45,706 - #47 carr
+INFO  11:58:45,706 - #9 [
+INFO  11:58:45,706 - #10 ]
+INFO  11:58:45,706 - #6 ;
+INFO  11:58:45,706 - #3 {
+INFO  11:58:45,706 - #47 carr
+INFO  11:58:45,707 - #7 =
+INFO  11:58:45,707 - #29 new
+INFO  11:58:45,710 - #47 char
+INFO  11:58:45,710 - #9 [
+INFO  11:58:45,710 - #45 2
+INFO  11:58:45,711 - #10 ]
+INFO  11:58:45,713 - #6 ;
+INFO  11:58:45,713 - #21 print
+INFO  11:58:45,713 - #12 (
+INFO  11:58:45,713 - #47 pi
+INFO  11:58:45,713 - #13 )
+INFO  11:58:45,714 - #6 ;
+INFO  11:58:45,714 - #4 }
+INFO  11:58:45,714 - #4 }
+INFO  11:58:45,726 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_more(
+          VarDecListMore_e(
+          ) [VarDecListMore_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             a
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               b
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclMore_comma]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           carr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_more(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ds(
+            DesignatorStatement_assign(
+              Designator_var(
+               carr
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr_add(
+                AddExpr_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_new_array(
+                          Type(
+                           char
+                          ) [Type]
+                          Expr_add(
+                            AddExpr_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_n(
+                                     2
+                                    ) [FactorSub_n]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddExpr_term]
+                          ) [Expr_add]
+                        ) [FactorSub_new_array]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddExpr_term]
+              ) [Expr_add]
+            ) [DesignatorStatement_assign]
+          ) [Statement_ds]
+        ) [StatementList_more]
+        Statement_print1(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_var(
+                      Designator_var(
+                       pi
+                      ) [Designator_var]
+                    ) [FactorSub_var]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  11:58:45,727 - =====================================================================
+INFO  11:58:45,753 - Pretraga na 8(carr), nadjeno Var carr: Arr of char, 2, 1 na liniji 8
+INFO  11:58:45,754 - Pretraga na 9(pi), nadjeno Con pi: int, 3, 0 na liniji 9
+INFO  11:58:45,754 - =====================================================================
+INFO  11:58:45,759 - Generisanje uspesno zavrseno!

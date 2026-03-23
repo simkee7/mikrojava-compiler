@@ -1,0 +1,96 @@
+INFO  13:26:47,071 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  13:26:47,116 - #2 program
+INFO  13:26:47,116 - #47 Keske
+INFO  13:26:47,116 - #5 const
+INFO  13:26:47,118 - #47 int
+INFO  13:26:47,118 - #47 pi
+INFO  13:26:47,119 - #7 =
+INFO  13:26:47,119 - #45 3
+INFO  13:26:47,119 - #6 ;
+INFO  13:26:47,122 - #5 const
+INFO  13:26:47,122 - #47 int
+INFO  13:26:47,123 - #47 pi
+INFO  13:26:47,123 - #7 =
+INFO  13:26:47,123 - #45 4
+INFO  13:26:47,123 - #6 ;
+INFO  13:26:47,123 - #47 char
+INFO  13:26:47,123 - #47 carr
+INFO  13:26:47,124 - #9 [
+INFO  13:26:47,124 - #10 ]
+INFO  13:26:47,124 - #6 ;
+INFO  13:26:47,125 - #3 {
+INFO  13:26:47,126 - #14 void
+INFO  13:26:47,126 - #47 main
+INFO  13:26:47,133 - #12 (
+INFO  13:26:47,133 - #13 )
+INFO  13:26:47,134 - #3 {
+INFO  13:26:47,134 - #4 }
+INFO  13:26:47,135 - #4 }
+INFO  13:26:47,139 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_const(
+        ConVarEnumDecList_e(
+        ) [ConVarEnumDecList_e]
+        ConDecList(
+          Type(
+           int
+          ) [Type]
+          ConDecl(
+           pi
+            Constant_number(
+             3
+            ) [Constant_number]
+          ) [ConDecl]
+          ConDeclMore_e(
+          ) [ConDeclMore_e]
+        ) [ConDecList]
+      ) [ConVarEnumDecList_const]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           4
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       carr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  13:26:47,140 - =====================================================================
+ERROR 13:26:47,146 - Dvostruka definicija konstante: pi na liniji 4
+INFO  13:26:47,146 - =====================================================================
+ERROR 13:26:47,146 - Parsiranje NIJE uspesno!

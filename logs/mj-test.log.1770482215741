@@ -1,0 +1,118 @@
+INFO  17:36:40,320 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  17:36:40,351 - #2 program
+INFO  17:36:40,351 - #47 Keske
+INFO  17:36:40,351 - #5 const
+INFO  17:36:40,354 - #47 int
+INFO  17:36:40,354 - #47 pi
+INFO  17:36:40,354 - #7 =
+INFO  17:36:40,355 - #45 3
+INFO  17:36:40,355 - #8 ,
+INFO  17:36:40,355 - #47 g
+INFO  17:36:40,356 - #7 =
+INFO  17:36:40,356 - #45 11
+INFO  17:36:40,356 - #6 ;
+INFO  17:36:40,357 - #47 int
+INFO  17:36:40,358 - #47 x
+INFO  17:36:40,358 - #6 ;
+INFO  17:36:40,360 - #47 char
+INFO  17:36:40,361 - #47 carr
+INFO  17:36:40,361 - #9 [
+INFO  17:36:40,361 - #10 ]
+INFO  17:36:40,361 - #6 ;
+INFO  17:36:40,361 - #11 enum
+INFO  17:36:40,361 - #47 Dani
+INFO  17:36:40,363 - #3 {
+INFO  17:36:40,363 - #47 PONEDELJAK
+INFO  17:36:40,364 - #4 }
+INFO  17:36:40,365 - #3 {
+INFO  17:36:40,365 - #14 void
+INFO  17:36:40,366 - #47 main
+INFO  17:36:40,366 - #12 (
+INFO  17:36:40,366 - #13 )
+INFO  17:36:40,367 - #3 {
+INFO  17:36:40,367 - #4 }
+INFO  17:36:40,367 - #4 }
+INFO  17:36:40,370 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_enum(
+    ConVarEnumDecList_var(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_const(
+          ConVarEnumDecList_e(
+          ) [ConVarEnumDecList_e]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pi
+              Constant_number(
+               3
+              ) [Constant_number]
+            ) [ConDecl]
+            ConDeclMore_comma(
+              ConDecl(
+               g
+                Constant_number(
+                 11
+                ) [Constant_number]
+              ) [ConDecl]
+              ConDeclMore_e(
+              ) [ConDeclMore_e]
+            ) [ConDeclMore_comma]
+          ) [ConDecList]
+        ) [ConVarEnumDecList_const]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           x
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_array(
+         carr
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDecList]
+    ) [ConVarEnumDecList_var]
+    EnumDecList(
+      EnumName(
+       Dani
+      ) [EnumName]
+      EnumDecl_simple(
+       PONEDELJAK
+      ) [EnumDecl_simple]
+      EnumDeclMore_e(
+      ) [EnumDeclMore_e]
+    ) [EnumDecList]
+  ) [ConVarEnumDecList_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  17:36:40,370 - =====================================================================
+INFO  17:36:40,376 - =====================================================================
+INFO  17:36:40,376 - Parsiranje uspesno zavrseno!

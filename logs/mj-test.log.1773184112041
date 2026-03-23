@@ -1,0 +1,310 @@
+INFO  23:45:54,118 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  23:45:54,160 - #2 program
+INFO  23:45:54,160 - #49 Probni
+INFO  23:45:54,161 - #5 const
+INFO  23:45:54,162 - #49 int
+INFO  23:45:54,162 - #49 pi
+INFO  23:45:54,163 - #7 =
+INFO  23:45:54,163 - #47 3
+INFO  23:45:54,163 - #6 ;
+INFO  23:45:54,165 - #49 int
+INFO  23:45:54,166 - #49 x
+INFO  23:45:54,166 - #8 ,
+INFO  23:45:54,166 - #49 arr
+INFO  23:45:54,166 - #9 [
+INFO  23:45:54,166 - #10 ]
+INFO  23:45:54,166 - #6 ;
+INFO  23:45:54,169 - #49 char
+INFO  23:45:54,170 - #49 niz
+INFO  23:45:54,170 - #9 [
+INFO  23:45:54,170 - #10 ]
+INFO  23:45:54,171 - #6 ;
+INFO  23:45:54,171 - #11 enum
+INFO  23:45:54,171 - #49 Boja
+INFO  23:45:54,177 - #3 {
+INFO  23:45:54,178 - #49 CRVENA
+INFO  23:45:54,178 - #8 ,
+INFO  23:45:54,179 - #49 PLAVA
+INFO  23:45:54,179 - #4 }
+INFO  23:45:54,180 - #3 {
+INFO  23:45:54,181 - #14 void
+INFO  23:45:54,181 - #49 main
+INFO  23:45:54,182 - #12 (
+INFO  23:45:54,182 - #13 )
+INFO  23:45:54,183 - #49 int
+INFO  23:45:54,183 - #49 i
+INFO  23:45:54,184 - #8 ,
+INFO  23:45:54,184 - #49 a
+INFO  23:45:54,184 - #8 ,
+INFO  23:45:54,184 - #49 b
+INFO  23:45:54,184 - #8 ,
+INFO  23:45:54,184 - #49 c
+INFO  23:45:54,184 - #6 ;
+INFO  23:45:54,184 - #49 char
+INFO  23:45:54,185 - #49 g
+INFO  23:45:54,185 - #6 ;
+INFO  23:45:54,185 - #3 {
+INFO  23:45:54,185 - #45 do
+INFO  23:45:54,186 - #3 {
+INFO  23:45:54,186 - #17 break
+INFO  23:45:54,186 - #6 ;
+INFO  23:45:54,186 - #18 continue
+INFO  23:45:54,188 - #6 ;
+INFO  23:45:54,188 - #45 do
+INFO  23:45:54,188 - #3 {
+INFO  23:45:54,189 - #17 break
+INFO  23:45:54,189 - #6 ;
+INFO  23:45:54,189 - #18 continue
+INFO  23:45:54,189 - #6 ;
+INFO  23:45:54,189 - #4 }
+INFO  23:45:54,189 - #46 while
+INFO  23:45:54,189 - #12 (
+INFO  23:45:54,190 - #48 1
+INFO  23:45:54,191 - #13 )
+INFO  23:45:54,194 - #6 ;
+INFO  23:45:54,194 - #18 continue
+INFO  23:45:54,194 - #6 ;
+INFO  23:45:54,195 - #17 break
+INFO  23:45:54,195 - #6 ;
+INFO  23:45:54,195 - #4 }
+INFO  23:45:54,195 - #46 while
+INFO  23:45:54,195 - #12 (
+INFO  23:45:54,195 - #48 1
+INFO  23:45:54,195 - #13 )
+INFO  23:45:54,195 - #6 ;
+INFO  23:45:54,196 - #4 }
+INFO  23:45:54,196 - #4 }
+INFO  23:45:54,203 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_enum(
+    ConVarEnumDecList_var(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_const(
+          ConVarEnumDecList_e(
+          ) [ConVarEnumDecList_e]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pi
+              Constant_number(
+               3
+              ) [Constant_number]
+            ) [ConDecl]
+            ConDeclMore_e(
+            ) [ConDeclMore_e]
+          ) [ConDecList]
+        ) [ConVarEnumDecList_const]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           x
+          ) [VarDecl_var]
+          VarDeclMore_comma(
+            VarDecl_array(
+             arr
+            ) [VarDecl_array]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclMore_comma]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_array(
+         niz
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDecList]
+    ) [ConVarEnumDecList_var]
+    EnumDecList(
+      EnumName(
+       Boja
+      ) [EnumName]
+      EnumDecl_simple(
+       CRVENA
+      ) [EnumDecl_simple]
+      EnumDeclMore_comma(
+        EnumDecl_simple(
+         PLAVA
+        ) [EnumDecl_simple]
+        EnumDeclMore_e(
+        ) [EnumDeclMore_e]
+      ) [EnumDeclMore_comma]
+    ) [EnumDecList]
+  ) [ConVarEnumDecList_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_more(
+          VarDecListMore_e(
+          ) [VarDecListMore_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             i
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               a
+              ) [VarDecl_var]
+              VarDeclMore_comma(
+                VarDecl_var(
+                 b
+                ) [VarDecl_var]
+                VarDeclMore_comma(
+                  VarDecl_var(
+                   c
+                  ) [VarDecl_var]
+                  VarDeclMore_e(
+                  ) [VarDeclMore_e]
+                ) [VarDeclMore_comma]
+              ) [VarDeclMore_comma]
+            ) [VarDeclMore_comma]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_var(
+           g
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_e(
+        ) [StatementList_e]
+        ZaGoTo_ss(
+          Statement_do(
+            DoNonterm(
+            ) [DoNonterm]
+            Statement_stmt(
+              StatementList_more(
+                StatementList_more(
+                  StatementList_more(
+                    StatementList_more(
+                      StatementList_more(
+                        StatementList_e(
+                        ) [StatementList_e]
+                        ZaGoTo_ss(
+                          Statement_break(
+                          ) [Statement_break]
+                        ) [ZaGoTo_ss]
+                      ) [StatementList_more]
+                      ZaGoTo_ss(
+                        Statement_continue(
+                        ) [Statement_continue]
+                      ) [ZaGoTo_ss]
+                    ) [StatementList_more]
+                    ZaGoTo_ss(
+                      Statement_do(
+                        DoNonterm(
+                        ) [DoNonterm]
+                        Statement_stmt(
+                          StatementList_more(
+                            StatementList_more(
+                              StatementList_e(
+                              ) [StatementList_e]
+                              ZaGoTo_ss(
+                                Statement_break(
+                                ) [Statement_break]
+                              ) [ZaGoTo_ss]
+                            ) [StatementList_more]
+                            ZaGoTo_ss(
+                              Statement_continue(
+                              ) [Statement_continue]
+                            ) [ZaGoTo_ss]
+                          ) [StatementList_more]
+                        ) [Statement_stmt]
+                        WhileNonterm(
+                        ) [WhileNonterm]
+                        Condition(
+                          CondTermList_term(
+                            CondTerm(
+                              CondFactList_fact(
+                                CondFact_expr(
+                                  AddExpr_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FactorSub_b(
+                                           1
+                                          ) [FactorSub_b]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddExpr_term]
+                                ) [CondFact_expr]
+                              ) [CondFactList_fact]
+                            ) [CondTerm]
+                          ) [CondTermList_term]
+                        ) [Condition]
+                      ) [Statement_do]
+                    ) [ZaGoTo_ss]
+                  ) [StatementList_more]
+                  ZaGoTo_ss(
+                    Statement_continue(
+                    ) [Statement_continue]
+                  ) [ZaGoTo_ss]
+                ) [StatementList_more]
+                ZaGoTo_ss(
+                  Statement_break(
+                  ) [Statement_break]
+                ) [ZaGoTo_ss]
+              ) [StatementList_more]
+            ) [Statement_stmt]
+            WhileNonterm(
+            ) [WhileNonterm]
+            Condition(
+              CondTermList_term(
+                CondTerm(
+                  CondFactList_fact(
+                    CondFact_expr(
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_b(
+                               1
+                              ) [FactorSub_b]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                    ) [CondFact_expr]
+                  ) [CondFactList_fact]
+                ) [CondTerm]
+              ) [CondTermList_term]
+            ) [Condition]
+          ) [Statement_do]
+        ) [ZaGoTo_ss]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  23:45:54,204 - =====================================================================
+INFO  23:45:54,211 - =====================================================================

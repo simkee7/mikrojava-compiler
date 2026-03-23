@@ -1,0 +1,46 @@
+program Keske
+
+const int pi = 3, g = 11;
+int x;
+char carr[];
+int inte[];
+enum Dani { PONEDELJAK , UTORAK = 5, SREDA}
+Dani d;
+const bool r = true;
+bool bole;
+{
+	void main() int b, are[];{
+	}
+	void blabla(int a, int g[]) int c, x; {
+	}
+	bool bla() int c, x; {
+		return true; //ako ne stavim return bice greska
+	}
+	int bl(int ggg, bool bbb2, int param1) bool prob; {
+		return ggg;
+	}
+	int bl2() {
+		return bl(6, true, 3) + 1;
+	}
+	int sss() {
+		return 1;
+	}
+	char blc(){
+		//break;//greska
+		//continue; //greska
+		//int i;
+		for(x=0; x < 5; x++){
+			break;
+			continue;
+			break;
+		}
+		//break; //greska
+		
+		//int a;
+		//bool c;
+		//a = c ? inte[0] : 7;   // OK ako je int[]
+		return 'a';
+	}
+	
+	
+}

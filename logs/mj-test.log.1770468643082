@@ -1,0 +1,87 @@
+INFO  13:50:27,530 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  13:50:27,577 - #2 program
+INFO  13:50:27,578 - #47 Keske
+INFO  13:50:27,578 - #5 const
+INFO  13:50:27,579 - #47 int
+INFO  13:50:27,579 - #47 pi
+INFO  13:50:27,579 - #7 =
+INFO  13:50:27,579 - #48 a
+INFO  13:50:27,580 - #8 ,
+INFO  13:50:27,580 - #47 g
+INFO  13:50:27,580 - #7 =
+INFO  13:50:27,580 - #45 11
+INFO  13:50:27,581 - #6 ;
+INFO  13:50:27,582 - #47 char
+INFO  13:50:27,585 - #47 carr
+INFO  13:50:27,585 - #9 [
+INFO  13:50:27,585 - #10 ]
+INFO  13:50:27,585 - #6 ;
+INFO  13:50:27,587 - #3 {
+INFO  13:50:27,588 - #14 void
+INFO  13:50:27,590 - #47 main
+INFO  13:50:27,590 - #12 (
+INFO  13:50:27,591 - #13 )
+INFO  13:50:27,598 - #3 {
+INFO  13:50:27,599 - #4 }
+INFO  13:50:27,599 - #4 }
+INFO  13:50:27,603 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_character(
+           a
+          ) [Constant_character]
+        ) [ConDecl]
+        ConDeclMore_comma(
+          ConDecl(
+           g
+            Constant_number(
+             11
+            ) [Constant_number]
+          ) [ConDecl]
+          ConDeclMore_e(
+          ) [ConDeclMore_e]
+        ) [ConDeclMore_comma]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       carr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  13:50:27,603 - =====================================================================
+ERROR 13:50:27,609 - Neadekvatna dodela konstanti pi na liniji 3
+INFO  13:50:27,609 - =====================================================================
+ERROR 13:50:27,609 - Parsiranje NIJE uspesno!

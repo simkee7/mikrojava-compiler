@@ -1,0 +1,154 @@
+INFO  19:13:19,244 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  19:13:19,295 - #2 program
+INFO  19:13:19,295 - #47 Keske
+INFO  19:13:19,295 - #5 const
+INFO  19:13:19,296 - #47 int
+INFO  19:13:19,297 - #47 pi
+INFO  19:13:19,297 - #7 =
+INFO  19:13:19,297 - #45 3
+INFO  19:13:19,297 - #8 ,
+INFO  19:13:19,298 - #47 g
+INFO  19:13:19,299 - #7 =
+INFO  19:13:19,299 - #45 11
+INFO  19:13:19,299 - #6 ;
+INFO  19:13:19,300 - #47 int
+INFO  19:13:19,301 - #47 x
+INFO  19:13:19,301 - #6 ;
+INFO  19:13:19,302 - #47 char
+INFO  19:13:19,303 - #47 carr
+INFO  19:13:19,303 - #9 [
+INFO  19:13:19,303 - #10 ]
+INFO  19:13:19,303 - #6 ;
+INFO  19:13:19,304 - #11 enum
+INFO  19:13:19,304 - #47 Dani
+INFO  19:13:19,311 - #3 {
+INFO  19:13:19,312 - #47 PONEDELJAK
+INFO  19:13:19,312 - #8 ,
+INFO  19:13:19,312 - #47 UTORAK
+INFO  19:13:19,312 - #7 =
+INFO  19:13:19,313 - #45 5
+INFO  19:13:19,313 - #8 ,
+INFO  19:13:19,313 - #47 SREDA
+INFO  19:13:19,313 - #4 }
+INFO  19:13:19,314 - #3 {
+INFO  19:13:19,315 - #14 void
+INFO  19:13:19,316 - #47 main
+INFO  19:13:19,316 - #12 (
+INFO  19:13:19,316 - #13 )
+INFO  19:13:19,318 - #3 {
+INFO  19:13:19,318 - #4 }
+INFO  19:13:19,319 - #14 void
+INFO  19:13:19,320 - #47 blabla
+INFO  19:13:19,321 - #12 (
+INFO  19:13:19,321 - #13 )
+INFO  19:13:19,321 - #3 {
+INFO  19:13:19,321 - #4 }
+INFO  19:13:19,321 - #4 }
+INFO  19:13:19,328 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_enum(
+    ConVarEnumDecList_var(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_const(
+          ConVarEnumDecList_e(
+          ) [ConVarEnumDecList_e]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pi
+              Constant_number(
+               3
+              ) [Constant_number]
+            ) [ConDecl]
+            ConDeclMore_comma(
+              ConDecl(
+               g
+                Constant_number(
+                 11
+                ) [Constant_number]
+              ) [ConDecl]
+              ConDeclMore_e(
+              ) [ConDeclMore_e]
+            ) [ConDeclMore_comma]
+          ) [ConDecList]
+        ) [ConVarEnumDecList_const]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           x
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_array(
+         carr
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDecList]
+    ) [ConVarEnumDecList_var]
+    EnumDecList(
+      EnumName(
+       Dani
+      ) [EnumName]
+      EnumDecl_simple(
+       PONEDELJAK
+      ) [EnumDecl_simple]
+      EnumDeclMore_comma(
+        EnumDecl_value(
+         UTORAK
+         5
+        ) [EnumDecl_value]
+        EnumDeclMore_comma(
+          EnumDecl_simple(
+           SREDA
+          ) [EnumDecl_simple]
+          EnumDeclMore_e(
+          ) [EnumDeclMore_e]
+        ) [EnumDeclMore_comma]
+      ) [EnumDeclMore_comma]
+    ) [EnumDecList]
+  ) [ConVarEnumDecList_enum]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_e(
+      ) [MethodDecList_e]
+      MethodDecl(
+        MethodName_void(
+         main
+        ) [MethodName_void]
+        FormParsList_e(
+        ) [FormParsList_e]
+        VarDecListMore_e(
+        ) [VarDecListMore_e]
+        StatementList_e(
+        ) [StatementList_e]
+      ) [MethodDecl]
+    ) [MethodDecList_more]
+    MethodDecl(
+      MethodName_void(
+       blabla
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  19:13:19,329 - =====================================================================
+INFO  19:13:19,334 - =====================================================================
+INFO  19:13:19,335 - Parsiranje uspesno zavrseno!

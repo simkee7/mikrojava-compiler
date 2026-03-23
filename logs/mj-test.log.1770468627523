@@ -1,0 +1,86 @@
+INFO  13:27:37,808 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  13:27:37,858 - #2 program
+INFO  13:27:37,859 - #47 Keske
+INFO  13:27:37,859 - #5 const
+INFO  13:27:37,860 - #47 int
+INFO  13:27:37,860 - #47 pi
+INFO  13:27:37,862 - #7 =
+INFO  13:27:37,862 - #48 a
+INFO  13:27:37,863 - #8 ,
+INFO  13:27:37,864 - #47 g
+INFO  13:27:37,864 - #7 =
+INFO  13:27:37,864 - #45 11
+INFO  13:27:37,864 - #6 ;
+INFO  13:27:37,865 - #47 char
+INFO  13:27:37,866 - #47 carr
+INFO  13:27:37,867 - #9 [
+INFO  13:27:37,867 - #10 ]
+INFO  13:27:37,867 - #6 ;
+INFO  13:27:37,868 - #3 {
+INFO  13:27:37,869 - #14 void
+INFO  13:27:37,870 - #47 main
+INFO  13:27:37,870 - #12 (
+INFO  13:27:37,871 - #13 )
+INFO  13:27:37,879 - #3 {
+INFO  13:27:37,879 - #4 }
+INFO  13:27:37,880 - #4 }
+INFO  13:27:37,884 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_character(
+           a
+          ) [Constant_character]
+        ) [ConDecl]
+        ConDeclMore_comma(
+          ConDecl(
+           g
+            Constant_number(
+             11
+            ) [Constant_number]
+          ) [ConDecl]
+          ConDeclMore_e(
+          ) [ConDeclMore_e]
+        ) [ConDeclMore_comma]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       carr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  13:27:37,884 - =====================================================================
+INFO  13:27:37,889 - =====================================================================
+INFO  13:27:37,890 - Parsiranje uspesno zavrseno!

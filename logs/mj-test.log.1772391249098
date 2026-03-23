@@ -1,0 +1,105 @@
+INFO  19:46:42,697 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  19:46:42,751 - #2 program
+INFO  19:46:42,751 - #47 Probni
+INFO  19:46:42,751 - #5 const
+INFO  19:46:42,753 - #47 int
+INFO  19:46:42,753 - #47 pi
+INFO  19:46:42,753 - #7 =
+INFO  19:46:42,754 - #45 3
+INFO  19:46:42,754 - #6 ;
+INFO  19:46:42,756 - #47 int
+INFO  19:46:42,756 - #47 x
+INFO  19:46:42,758 - #8 ,
+INFO  19:46:42,758 - #47 y
+INFO  19:46:42,758 - #9 [
+INFO  19:46:42,758 - #10 ]
+INFO  19:46:42,758 - #6 ;
+INFO  19:46:42,759 - #3 {
+INFO  19:46:42,760 - #14 void
+INFO  19:46:42,762 - #47 main
+INFO  19:46:42,762 - #12 (
+INFO  19:46:42,762 - #13 )
+INFO  19:46:42,762 - #3 {
+INFO  19:46:42,763 - #21 print
+INFO  19:46:42,770 - #12 (
+INFO  19:46:42,770 - #45 1
+INFO  19:46:42,772 - #13 )
+INFO  19:46:42,773 - #6 ;
+INFO  19:46:42,773 - #4 }
+INFO  19:46:42,774 - #4 }
+INFO  19:46:42,779 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_more(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_print1(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_n(
+                     1
+                    ) [FactorSub_n]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  19:46:42,779 - =====================================================================
+INFO  19:46:42,795 - =====================================================================
+INFO  19:46:42,797 - Generisanje uspesno zavrseno!

@@ -1,0 +1,146 @@
+INFO  18:23:43,311 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  18:23:43,341 - #2 program
+INFO  18:23:43,342 - #47 Keske
+INFO  18:23:43,342 - #5 const
+INFO  18:23:43,343 - #47 int
+INFO  18:23:43,343 - #47 pi
+INFO  18:23:43,343 - #7 =
+INFO  18:23:43,344 - #45 3
+INFO  18:23:43,344 - #8 ,
+INFO  18:23:43,344 - #47 g
+INFO  18:23:43,344 - #7 =
+INFO  18:23:43,344 - #45 11
+INFO  18:23:43,345 - #6 ;
+INFO  18:23:43,345 - #47 int
+INFO  18:23:43,346 - #47 x
+INFO  18:23:43,347 - #6 ;
+INFO  18:23:43,347 - #47 char
+INFO  18:23:43,348 - #47 carr
+INFO  18:23:43,348 - #9 [
+INFO  18:23:43,348 - #10 ]
+INFO  18:23:43,348 - #6 ;
+INFO  18:23:43,349 - #11 enum
+INFO  18:23:43,349 - #47 Dani
+INFO  18:23:43,350 - #3 {
+INFO  18:23:43,351 - #47 PONEDELJAK
+INFO  18:23:43,351 - #8 ,
+INFO  18:23:43,351 - #47 UTORAK
+INFO  18:23:43,351 - #7 =
+INFO  18:23:43,351 - #45 5
+INFO  18:23:43,351 - #4 }
+INFO  18:23:43,352 - #11 enum
+INFO  18:23:43,352 - #47 Dani
+INFO  18:23:43,352 - #3 {
+INFO  18:23:43,352 - #47 SREDA
+INFO  18:23:43,352 - #4 }
+INFO  18:23:43,352 - #3 {
+INFO  18:23:43,352 - #14 void
+INFO  18:23:43,354 - #47 main
+INFO  18:23:43,354 - #12 (
+INFO  18:23:43,354 - #13 )
+INFO  18:23:43,354 - #3 {
+INFO  18:23:43,355 - #4 }
+INFO  18:23:43,356 - #4 }
+INFO  18:23:43,361 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_enum(
+    ConVarEnumDecList_enum(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_var(
+          ConVarEnumDecList_const(
+            ConVarEnumDecList_e(
+            ) [ConVarEnumDecList_e]
+            ConDecList(
+              Type(
+               int
+              ) [Type]
+              ConDecl(
+               pi
+                Constant_number(
+                 3
+                ) [Constant_number]
+              ) [ConDecl]
+              ConDeclMore_comma(
+                ConDecl(
+                 g
+                  Constant_number(
+                   11
+                  ) [Constant_number]
+                ) [ConDecl]
+                ConDeclMore_e(
+                ) [ConDeclMore_e]
+              ) [ConDeclMore_comma]
+            ) [ConDecList]
+          ) [ConVarEnumDecList_const]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             x
+            ) [VarDecl_var]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDecList]
+        ) [ConVarEnumDecList_var]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           carr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      EnumDecList(
+        EnumName(
+         Dani
+        ) [EnumName]
+        EnumDecl_simple(
+         PONEDELJAK
+        ) [EnumDecl_simple]
+        EnumDeclMore_comma(
+          EnumDecl_value(
+           UTORAK
+           5
+          ) [EnumDecl_value]
+          EnumDeclMore_e(
+          ) [EnumDeclMore_e]
+        ) [EnumDeclMore_comma]
+      ) [EnumDecList]
+    ) [ConVarEnumDecList_enum]
+    EnumDecList(
+      EnumName(
+       Dani
+      ) [EnumName]
+      EnumDecl_simple(
+       SREDA
+      ) [EnumDecl_simple]
+      EnumDeclMore_e(
+      ) [EnumDeclMore_e]
+    ) [EnumDecList]
+  ) [ConVarEnumDecList_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  18:23:43,361 - =====================================================================
+ERROR 18:23:43,365 - Dvostruka definicija enum-a: Dani na liniji 7
+INFO  18:23:43,366 - =====================================================================
+ERROR 18:23:43,366 - Parsiranje NIJE uspesno!

@@ -1,0 +1,200 @@
+INFO  13:30:45,839 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  13:30:45,901 - #2 program
+INFO  13:30:45,901 - #47 Probni
+INFO  13:30:45,901 - #5 const
+INFO  13:30:45,903 - #47 int
+INFO  13:30:45,903 - #47 pi
+INFO  13:30:45,904 - #7 =
+INFO  13:30:45,904 - #45 3
+INFO  13:30:45,904 - #6 ;
+INFO  13:30:45,906 - #47 int
+INFO  13:30:45,906 - #47 x
+INFO  13:30:45,906 - #8 ,
+INFO  13:30:45,908 - #47 y
+INFO  13:30:45,908 - #9 [
+INFO  13:30:45,908 - #10 ]
+INFO  13:30:45,908 - #6 ;
+INFO  13:30:45,910 - #3 {
+INFO  13:30:45,912 - #14 void
+INFO  13:30:45,913 - #47 main
+INFO  13:30:45,913 - #12 (
+INFO  13:30:45,913 - #13 )
+INFO  13:30:45,914 - #47 int
+INFO  13:30:45,915 - #47 a
+INFO  13:30:45,922 - #8 ,
+INFO  13:30:45,922 - #47 b
+INFO  13:30:45,923 - #8 ,
+INFO  13:30:45,923 - #47 c
+INFO  13:30:45,923 - #9 [
+INFO  13:30:45,923 - #10 ]
+INFO  13:30:45,923 - #6 ;
+INFO  13:30:45,924 - #47 char
+INFO  13:30:45,924 - #47 carr
+INFO  13:30:45,924 - #9 [
+INFO  13:30:45,924 - #10 ]
+INFO  13:30:45,924 - #6 ;
+INFO  13:30:45,924 - #3 {
+INFO  13:30:45,924 - #47 c
+INFO  13:30:45,925 - #7 =
+INFO  13:30:45,925 - #29 new
+INFO  13:30:45,926 - #47 int
+INFO  13:30:45,926 - #9 [
+INFO  13:30:45,926 - #45 2
+INFO  13:30:45,927 - #10 ]
+INFO  13:30:45,929 - #20 read
+ERROR 13:30:45,930 - 
+Sintaksna greska na liniji 9
+INFO  13:30:45,930 - #12 (
+INFO  13:30:45,930 - #47 c
+INFO  13:30:45,930 - #9 [
+INFO  13:30:45,931 - #45 1
+INFO  13:30:45,931 - #10 ]
+INFO  13:30:45,931 - #13 )
+INFO  13:30:45,932 - #6 ;
+INFO  13:30:45,932 - #21 print
+INFO  13:30:45,932 - #12 (
+INFO  13:30:45,932 - #47 c
+ERROR 13:30:45,937 - Oporavak od greske u DS. Linija: 40
+INFO  13:30:45,939 - #9 [
+INFO  13:30:45,940 - #45 1
+INFO  13:30:45,940 - #10 ]
+INFO  13:30:45,941 - #13 )
+INFO  13:30:45,941 - #6 ;
+INFO  13:30:45,941 - #4 }
+INFO  13:30:45,942 - #4 }
+INFO  13:30:45,949 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_more(
+          VarDecListMore_e(
+          ) [VarDecListMore_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             a
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               b
+              ) [VarDecl_var]
+              VarDeclMore_comma(
+                VarDecl_array(
+                 c
+                ) [VarDecl_array]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclMore_comma]
+            ) [VarDeclMore_comma]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           carr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_more(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ds(
+            DesignatorStatement_error(
+            ) [DesignatorStatement_error]
+          ) [Statement_ds]
+        ) [StatementList_more]
+        Statement_print1(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_var(
+                      Designator_elem(
+                        DesignatorArrayName(
+                         c
+                        ) [DesignatorArrayName]
+                        Expr_add(
+                          AddExpr_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_n(
+                                   1
+                                  ) [FactorSub_n]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddExpr_term]
+                        ) [Expr_add]
+                      ) [Designator_elem]
+                    ) [FactorSub_var]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  13:30:45,949 - =====================================================================
+INFO  13:30:45,972 - Pretraga na 10(c), nadjeno Elem c[$]: int, -1, -1 na liniji 10
+INFO  13:30:45,972 - =====================================================================
+ERROR 13:30:45,972 - Parsiranje NIJE uspesno!

@@ -1,0 +1,81 @@
+INFO  19:31:40,404 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  19:31:40,452 - #2 program
+INFO  19:31:40,452 - #47 Probni
+INFO  19:31:40,452 - #5 const
+INFO  19:31:40,454 - #47 int
+INFO  19:31:40,454 - #47 pi
+INFO  19:31:40,454 - #7 =
+INFO  19:31:40,456 - #45 3
+INFO  19:31:40,456 - #6 ;
+INFO  19:31:40,457 - #3 {
+INFO  19:31:40,457 - #14 void
+INFO  19:31:40,458 - #47 main
+INFO  19:31:40,458 - #12 (
+INFO  19:31:40,459 - #13 )
+INFO  19:31:40,459 - #3 {
+INFO  19:31:40,461 - #21 print
+INFO  19:31:40,461 - #12 (
+INFO  19:31:40,462 - #45 1
+INFO  19:31:40,463 - #13 )
+INFO  19:31:40,465 - #6 ;
+INFO  19:31:40,465 - #4 }
+INFO  19:31:40,466 - #4 }
+INFO  19:31:40,471 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_const(
+    ConVarEnumDecList_e(
+    ) [ConVarEnumDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDecl(
+       pi
+        Constant_number(
+         3
+        ) [Constant_number]
+      ) [ConDecl]
+      ConDeclMore_e(
+      ) [ConDeclMore_e]
+    ) [ConDecList]
+  ) [ConVarEnumDecList_const]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_more(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_print1(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_n(
+                     1
+                    ) [FactorSub_n]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  19:31:40,472 - =====================================================================
+INFO  19:31:40,479 - =====================================================================
+INFO  19:31:40,482 - Generisanje uspesno zavrseno!

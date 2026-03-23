@@ -1,0 +1,119 @@
+INFO  15:47:31,334 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  15:47:31,381 - #2 program
+INFO  15:47:31,381 - #47 Keske
+INFO  15:47:31,381 - #5 const
+INFO  15:47:31,382 - #47 int
+INFO  15:47:31,383 - #47 pi
+INFO  15:47:31,383 - #7 =
+INFO  15:47:31,383 - #45 3
+INFO  15:47:31,383 - #8 ,
+INFO  15:47:31,384 - #47 g
+INFO  15:47:31,384 - #7 =
+INFO  15:47:31,384 - #45 11
+INFO  15:47:31,385 - #6 ;
+INFO  15:47:31,385 - #47 int
+INFO  15:47:31,386 - #47 x
+INFO  15:47:31,386 - #6 ;
+INFO  15:47:31,388 - #47 char
+INFO  15:47:31,390 - #47 carr
+INFO  15:47:31,390 - #9 [
+INFO  15:47:31,390 - #10 ]
+INFO  15:47:31,391 - #6 ;
+INFO  15:47:31,391 - #11 enum
+INFO  15:47:31,391 - #47 Dani
+INFO  15:47:31,392 - #3 {
+INFO  15:47:31,393 - #47 PONEDELJAK
+INFO  15:47:31,394 - #4 }
+INFO  15:47:31,395 - #3 {
+INFO  15:47:31,396 - #14 void
+INFO  15:47:31,397 - #47 main
+INFO  15:47:31,397 - #12 (
+INFO  15:47:31,398 - #13 )
+INFO  15:47:31,398 - #3 {
+INFO  15:47:31,399 - #4 }
+INFO  15:47:31,400 - #4 }
+INFO  15:47:31,405 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_enum(
+    ConVarEnumDecList_var(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_const(
+          ConVarEnumDecList_e(
+          ) [ConVarEnumDecList_e]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pi
+              Constant_number(
+               3
+              ) [Constant_number]
+            ) [ConDecl]
+            ConDeclMore_comma(
+              ConDecl(
+               g
+                Constant_number(
+                 11
+                ) [Constant_number]
+              ) [ConDecl]
+              ConDeclMore_e(
+              ) [ConDeclMore_e]
+            ) [ConDeclMore_comma]
+          ) [ConDecList]
+        ) [ConVarEnumDecList_const]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           x
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_array(
+         carr
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDecList]
+    ) [ConVarEnumDecList_var]
+    EnumDecList(
+      EnumName(
+       Dani
+      ) [EnumName]
+      EnumDecl_simple(
+       PONEDELJAK
+      ) [EnumDecl_simple]
+      EnumDeclMore_e(
+      ) [EnumDeclMore_e]
+    ) [EnumDecList]
+  ) [ConVarEnumDecList_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  15:47:31,405 - =====================================================================
+ERROR 15:47:31,413 - Neadekvatna dodela konstanti pi na liniji 3
+ERROR 15:47:31,414 - Neadekvatna dodela konstanti g na liniji 3
+INFO  15:47:31,414 - =====================================================================

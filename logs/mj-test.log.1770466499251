@@ -1,0 +1,75 @@
+INFO  13:14:53,507 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  13:14:53,556 - #2 program
+INFO  13:14:53,557 - #47 Keske
+INFO  13:14:53,557 - #5 const
+INFO  13:14:53,558 - #47 byte
+INFO  13:14:53,558 - #47 pi
+INFO  13:14:53,558 - #7 =
+INFO  13:14:53,559 - #45 3
+INFO  13:14:53,559 - #6 ;
+INFO  13:14:53,560 - #47 char
+INFO  13:14:53,560 - #47 carr
+INFO  13:14:53,560 - #9 [
+INFO  13:14:53,561 - #10 ]
+INFO  13:14:53,561 - #6 ;
+INFO  13:14:53,561 - #3 {
+INFO  13:14:53,563 - #14 void
+INFO  13:14:53,563 - #47 main
+INFO  13:14:53,564 - #12 (
+INFO  13:14:53,564 - #13 )
+INFO  13:14:53,565 - #3 {
+INFO  13:14:53,566 - #4 }
+INFO  13:14:53,567 - #4 }
+INFO  13:14:53,573 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         byte
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       carr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  13:14:53,580 - =====================================================================
+ERROR 13:14:53,585 - Nepostojeci tip podatka: byte na liniji 3
+INFO  13:14:53,585 - =====================================================================
+ERROR 13:14:53,586 - Parsiranje NIJE uspesno!

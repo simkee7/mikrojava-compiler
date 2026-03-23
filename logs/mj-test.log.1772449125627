@@ -1,0 +1,147 @@
+INFO  11:50:58,249 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  11:50:58,294 - #2 program
+INFO  11:50:58,295 - #47 Probni
+INFO  11:50:58,295 - #5 const
+INFO  11:50:58,296 - #47 int
+INFO  11:50:58,296 - #47 pi
+INFO  11:50:58,297 - #7 =
+INFO  11:50:58,297 - #45 3
+INFO  11:50:58,297 - #6 ;
+INFO  11:50:58,298 - #47 int
+INFO  11:50:58,300 - #47 x
+INFO  11:50:58,300 - #8 ,
+INFO  11:50:58,301 - #47 y
+INFO  11:50:58,301 - #9 [
+INFO  11:50:58,301 - #10 ]
+INFO  11:50:58,302 - #6 ;
+INFO  11:50:58,303 - #3 {
+INFO  11:50:58,305 - #14 void
+INFO  11:50:58,306 - #47 main
+INFO  11:50:58,306 - #12 (
+INFO  11:50:58,307 - #13 )
+INFO  11:50:58,307 - #47 int
+INFO  11:50:58,308 - #47 a
+INFO  11:50:58,315 - #8 ,
+INFO  11:50:58,315 - #47 b
+INFO  11:50:58,315 - #6 ;
+INFO  11:50:58,315 - #47 char
+INFO  11:50:58,315 - #47 carr
+INFO  11:50:58,315 - #9 [
+INFO  11:50:58,316 - #10 ]
+INFO  11:50:58,316 - #6 ;
+INFO  11:50:58,316 - #3 {
+INFO  11:50:58,316 - #21 print
+INFO  11:50:58,317 - #12 (
+INFO  11:50:58,317 - #47 pi
+INFO  11:50:58,318 - #13 )
+INFO  11:50:58,321 - #6 ;
+INFO  11:50:58,321 - #4 }
+INFO  11:50:58,321 - #4 }
+INFO  11:50:58,325 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_more(
+          VarDecListMore_e(
+          ) [VarDecListMore_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             a
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               b
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclMore_comma]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           carr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_print1(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_var(
+                      Designator_var(
+                       pi
+                      ) [Designator_var]
+                    ) [FactorSub_var]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  11:50:58,326 - =====================================================================
+INFO  11:50:58,347 - Pretraga na 8(pi), nadjeno Con pi: int, 3, 0 na liniji 8
+INFO  11:50:58,348 - =====================================================================
+INFO  11:50:58,352 - Generisanje uspesno zavrseno!

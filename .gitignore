@@ -1,0 +1,12 @@
+*.class
+*.log
+.idea/
+.vscode/
+out/
+build/
+target/
+bin/
+*.iml
+.project
+.classpath
+.settings/

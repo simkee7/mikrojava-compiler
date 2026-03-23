@@ -1,0 +1,73 @@
+INFO  15:40:08,848 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  15:40:08,884 - #2 program
+INFO  15:40:08,884 - #47 Keske
+INFO  15:40:08,884 - #5 const
+INFO  15:40:08,885 - #47 int
+INFO  15:40:08,886 - #47 pi
+INFO  15:40:08,886 - #7 =
+INFO  15:40:08,887 - #45 3
+INFO  15:40:08,887 - #6 ;
+INFO  15:40:08,888 - #47 char
+INFO  15:40:08,888 - #47 carr
+INFO  15:40:08,889 - #9 [
+INFO  15:40:08,889 - #10 ]
+INFO  15:40:08,889 - #6 ;
+INFO  15:40:08,890 - #3 {
+INFO  15:40:08,891 - #14 void
+INFO  15:40:08,893 - #47 main
+INFO  15:40:08,893 - #12 (
+INFO  15:40:08,893 - #13 )
+INFO  15:40:08,893 - #3 {
+INFO  15:40:08,894 - #4 }
+INFO  15:40:08,894 - #4 }
+INFO  15:40:08,898 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       carr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  15:40:08,900 - =====================================================================
+INFO  15:40:08,900 - Parsiranje uspesno zavrseno!

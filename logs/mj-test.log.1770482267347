@@ -1,0 +1,126 @@
+INFO  17:37:30,815 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  17:37:30,844 - #2 program
+INFO  17:37:30,844 - #47 Keske
+INFO  17:37:30,844 - #5 const
+INFO  17:37:30,846 - #47 int
+INFO  17:37:30,846 - #47 pi
+INFO  17:37:30,847 - #7 =
+INFO  17:37:30,847 - #45 3
+INFO  17:37:30,847 - #8 ,
+INFO  17:37:30,848 - #47 g
+INFO  17:37:30,848 - #7 =
+INFO  17:37:30,848 - #45 11
+INFO  17:37:30,849 - #6 ;
+INFO  17:37:30,850 - #47 int
+INFO  17:37:30,852 - #47 x
+INFO  17:37:30,852 - #6 ;
+INFO  17:37:30,853 - #47 char
+INFO  17:37:30,854 - #47 carr
+INFO  17:37:30,854 - #9 [
+INFO  17:37:30,854 - #10 ]
+INFO  17:37:30,854 - #6 ;
+INFO  17:37:30,854 - #11 enum
+INFO  17:37:30,854 - #47 Dani
+INFO  17:37:30,856 - #3 {
+INFO  17:37:30,857 - #47 PONEDELJAK
+INFO  17:37:30,857 - #8 ,
+INFO  17:37:30,857 - #47 PONEDELJAK
+INFO  17:37:30,858 - #4 }
+INFO  17:37:30,858 - #3 {
+INFO  17:37:30,859 - #14 void
+INFO  17:37:30,860 - #47 main
+INFO  17:37:30,860 - #12 (
+INFO  17:37:30,860 - #13 )
+INFO  17:37:30,860 - #3 {
+INFO  17:37:30,862 - #4 }
+INFO  17:37:30,862 - #4 }
+INFO  17:37:30,866 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_enum(
+    ConVarEnumDecList_var(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_const(
+          ConVarEnumDecList_e(
+          ) [ConVarEnumDecList_e]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pi
+              Constant_number(
+               3
+              ) [Constant_number]
+            ) [ConDecl]
+            ConDeclMore_comma(
+              ConDecl(
+               g
+                Constant_number(
+                 11
+                ) [Constant_number]
+              ) [ConDecl]
+              ConDeclMore_e(
+              ) [ConDeclMore_e]
+            ) [ConDeclMore_comma]
+          ) [ConDecList]
+        ) [ConVarEnumDecList_const]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           x
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_array(
+         carr
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDecList]
+    ) [ConVarEnumDecList_var]
+    EnumDecList(
+      EnumName(
+       Dani
+      ) [EnumName]
+      EnumDecl_simple(
+       PONEDELJAK
+      ) [EnumDecl_simple]
+      EnumDeclMore_comma(
+        EnumDecl_simple(
+         PONEDELJAK
+        ) [EnumDecl_simple]
+        EnumDeclMore_e(
+        ) [EnumDeclMore_e]
+      ) [EnumDeclMore_comma]
+    ) [EnumDecList]
+  ) [ConVarEnumDecList_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  17:37:30,866 - =====================================================================
+ERROR 17:37:30,871 - Dvostruka definicija enum konstante: PONEDELJAK na liniji 6
+INFO  17:37:30,872 - =====================================================================
+ERROR 17:37:30,872 - Parsiranje NIJE uspesno!

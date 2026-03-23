@@ -1,0 +1,46 @@
+INFO  11:09:50,238 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  11:09:50,297 - #2 program
+INFO  11:09:50,298 - #47 Keske
+INFO  11:09:50,298 - #47 int
+INFO  11:09:50,299 - #47 c
+INFO  11:09:50,300 - #6 ;
+INFO  11:09:50,300 - #3 {
+INFO  11:09:50,302 - #14 void
+INFO  11:09:50,303 - #47 probni
+INFO  11:09:50,303 - #12 (
+INFO  11:09:50,303 - #13 )
+INFO  11:09:50,304 - #3 {
+INFO  11:09:50,304 - #4 }
+INFO  11:09:50,305 - #4 }
+INFO  11:09:50,308 - Program(
+ Keske
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_e(
+    ) [ConVarEnumDecList_e]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       c
+      ) [VarDecl_var]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl_void(
+     probni
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl_void]
+  ) [MethodDecList_more]
+) [Program]
+INFO  11:09:50,315 - =====================================================================
+INFO  11:09:50,315 - Parsiranje uspesno zavrseno!

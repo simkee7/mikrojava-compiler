@@ -1,0 +1,2213 @@
+INFO  01:19:35,615 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\test301.mj
+INFO  01:19:38,190 - #2 program
+INFO  01:19:38,191 - #47 test301
+INFO  01:19:38,191 - #11 enum
+INFO  01:19:38,240 - #47 Broj
+INFO  01:19:38,240 - #3 {
+INFO  01:19:38,264 - #47 NULA
+INFO  01:19:38,264 - #8 ,
+INFO  01:19:38,264 - #47 JEDAN
+INFO  01:19:38,265 - #8 ,
+INFO  01:19:38,265 - #47 PET
+INFO  01:19:38,265 - #7 =
+INFO  01:19:38,265 - #45 5
+INFO  01:19:38,265 - #8 ,
+INFO  01:19:38,266 - #47 DESET
+INFO  01:19:38,266 - #7 =
+INFO  01:19:38,266 - #45 10
+INFO  01:19:38,266 - #4 }
+INFO  01:19:38,294 - #5 const
+INFO  01:19:38,327 - #47 int
+INFO  01:19:38,327 - #47 nula
+INFO  01:19:38,357 - #7 =
+INFO  01:19:38,357 - #45 0
+INFO  01:19:38,365 - #6 ;
+INFO  01:19:38,412 - #5 const
+INFO  01:19:38,444 - #47 int
+INFO  01:19:38,444 - #47 jedan
+INFO  01:19:38,444 - #7 =
+INFO  01:19:38,444 - #45 1
+INFO  01:19:38,444 - #6 ;
+INFO  01:19:38,444 - #5 const
+INFO  01:19:38,445 - #47 int
+INFO  01:19:38,445 - #47 pet
+INFO  01:19:38,445 - #7 =
+INFO  01:19:38,446 - #45 5
+INFO  01:19:38,446 - #6 ;
+INFO  01:19:38,446 - #47 int
+INFO  01:19:38,446 - #47 niz
+INFO  01:19:38,446 - #9 [
+INFO  01:19:38,446 - #10 ]
+INFO  01:19:38,446 - #6 ;
+INFO  01:19:38,471 - #47 char
+INFO  01:19:38,504 - #47 nizch
+INFO  01:19:38,505 - #9 [
+INFO  01:19:38,505 - #10 ]
+INFO  01:19:38,505 - #6 ;
+INFO  01:19:38,505 - #47 int
+INFO  01:19:38,506 - #47 a
+INFO  01:19:38,507 - #6 ;
+INFO  01:19:38,507 - #3 {
+INFO  01:19:38,507 - #14 void
+INFO  01:19:38,529 - #47 main
+INFO  01:19:38,529 - #12 (
+INFO  01:19:38,529 - #13 )
+INFO  01:19:38,554 - #47 int
+INFO  01:19:38,580 - #47 bodovi
+INFO  01:19:38,581 - #6 ;
+INFO  01:19:38,581 - #47 int
+INFO  01:19:38,581 - #47 temp
+INFO  01:19:38,581 - #6 ;
+INFO  01:19:38,581 - #47 Broj
+INFO  01:19:38,581 - #47 nula
+INFO  01:19:38,581 - #8 ,
+INFO  01:19:38,581 - #47 jedan
+INFO  01:19:38,582 - #6 ;
+INFO  01:19:38,582 - #47 bool
+INFO  01:19:38,582 - #47 bt
+INFO  01:19:38,582 - #6 ;
+INFO  01:19:38,582 - #3 {
+INFO  01:19:38,582 - #47 nula
+INFO  01:19:38,607 - #7 =
+INFO  01:19:38,607 - #47 Broj
+INFO  01:19:38,682 - #44 .
+INFO  01:19:38,682 - #47 NULA
+INFO  01:19:38,714 - #6 ;
+INFO  01:19:38,775 - #47 jedan
+INFO  01:19:38,775 - #7 =
+INFO  01:19:38,775 - #47 Broj
+INFO  01:19:38,775 - #44 .
+INFO  01:19:38,776 - #47 JEDAN
+INFO  01:19:38,776 - #6 ;
+INFO  01:19:38,776 - #47 bodovi
+INFO  01:19:38,776 - #7 =
+INFO  01:19:38,776 - #45 0
+INFO  01:19:38,776 - #6 ;
+INFO  01:19:38,776 - #47 bodovi
+INFO  01:19:38,777 - #43 ++
+INFO  01:19:38,777 - #6 ;
+INFO  01:19:38,777 - #47 bodovi
+INFO  01:19:38,777 - #7 =
+INFO  01:19:38,778 - #47 bodovi
+INFO  01:19:38,778 - #36 +
+INFO  01:19:38,778 - #47 jedan
+INFO  01:19:38,819 - #6 ;
+INFO  01:19:38,820 - #47 bodovi
+INFO  01:19:38,820 - #7 =
+INFO  01:19:38,820 - #47 bodovi
+INFO  01:19:38,820 - #38 *
+INFO  01:19:38,820 - #47 pet
+INFO  01:19:38,874 - #6 ;
+INFO  01:19:38,874 - #47 bodovi
+INFO  01:19:38,874 - #42 --
+INFO  01:19:38,874 - #6 ;
+INFO  01:19:38,874 - #21 print
+INFO  01:19:38,875 - #12 (
+INFO  01:19:38,875 - #47 bodovi
+INFO  01:19:38,875 - #13 )
+INFO  01:19:38,875 - #6 ;
+INFO  01:19:38,875 - #21 print
+INFO  01:19:38,875 - #12 (
+INFO  01:19:38,875 - #47 eol
+INFO  01:19:38,875 - #13 )
+INFO  01:19:38,876 - #6 ;
+INFO  01:19:38,876 - #47 niz
+INFO  01:19:38,876 - #7 =
+INFO  01:19:38,876 - #29 new
+INFO  01:19:38,876 - #47 int
+INFO  01:19:38,877 - #9 [
+INFO  01:19:38,877 - #45 3
+INFO  01:19:38,877 - #10 ]
+INFO  01:19:38,877 - #6 ;
+INFO  01:19:38,877 - #47 niz
+INFO  01:19:38,877 - #9 [
+INFO  01:19:38,907 - #47 nula
+INFO  01:19:38,907 - #10 ]
+INFO  01:19:38,907 - #7 =
+INFO  01:19:38,907 - #45 2
+INFO  01:19:38,908 - #6 ;
+INFO  01:19:38,908 - #47 niz
+INFO  01:19:38,908 - #9 [
+INFO  01:19:38,908 - #47 jedan
+INFO  01:19:38,908 - #10 ]
+INFO  01:19:38,908 - #7 =
+INFO  01:19:38,908 - #45 3
+INFO  01:19:38,908 - #6 ;
+INFO  01:19:38,909 - #47 niz
+INFO  01:19:38,909 - #9 [
+INFO  01:19:38,909 - #47 niz
+INFO  01:19:38,909 - #9 [
+INFO  01:19:38,909 - #47 nula
+INFO  01:19:38,909 - #10 ]
+INFO  01:19:38,909 - #10 ]
+INFO  01:19:38,909 - #7 =
+INFO  01:19:38,909 - #47 niz
+INFO  01:19:38,909 - #9 [
+INFO  01:19:38,909 - #45 1
+INFO  01:19:38,910 - #10 ]
+INFO  01:19:38,910 - #38 *
+INFO  01:19:38,910 - #45 4
+INFO  01:19:38,910 - #6 ;
+INFO  01:19:38,910 - #47 bodovi
+INFO  01:19:38,910 - #7 =
+INFO  01:19:38,910 - #47 niz
+INFO  01:19:38,910 - #9 [
+INFO  01:19:38,910 - #45 2
+INFO  01:19:38,911 - #10 ]
+INFO  01:19:38,911 - #39 /
+INFO  01:19:38,911 - #47 niz
+INFO  01:19:38,931 - #9 [
+INFO  01:19:38,931 - #45 0
+INFO  01:19:38,931 - #10 ]
+INFO  01:19:38,931 - #6 ;
+INFO  01:19:38,931 - #21 print
+INFO  01:19:38,932 - #12 (
+INFO  01:19:38,932 - #47 bodovi
+INFO  01:19:38,932 - #13 )
+INFO  01:19:38,932 - #6 ;
+INFO  01:19:38,932 - #21 print
+INFO  01:19:38,932 - #12 (
+INFO  01:19:38,933 - #47 eol
+INFO  01:19:38,933 - #13 )
+INFO  01:19:38,933 - #6 ;
+INFO  01:19:38,933 - #21 print
+INFO  01:19:38,933 - #12 (
+INFO  01:19:38,933 - #47 niz
+INFO  01:19:38,933 - #9 [
+INFO  01:19:38,933 - #45 2
+INFO  01:19:38,933 - #10 ]
+INFO  01:19:38,933 - #13 )
+INFO  01:19:38,934 - #6 ;
+INFO  01:19:38,934 - #21 print
+INFO  01:19:38,934 - #12 (
+INFO  01:19:38,934 - #47 eol
+INFO  01:19:38,934 - #13 )
+INFO  01:19:38,934 - #6 ;
+INFO  01:19:38,934 - #47 nizch
+INFO  01:19:38,934 - #7 =
+INFO  01:19:38,934 - #29 new
+INFO  01:19:38,934 - #47 char
+INFO  01:19:38,934 - #9 [
+INFO  01:19:38,935 - #45 3
+INFO  01:19:38,935 - #10 ]
+INFO  01:19:38,935 - #6 ;
+INFO  01:19:38,935 - #47 nizch
+INFO  01:19:38,935 - #9 [
+INFO  01:19:38,935 - #45 0
+INFO  01:19:38,935 - #10 ]
+INFO  01:19:38,935 - #7 =
+INFO  01:19:38,936 - #48 a
+INFO  01:19:38,936 - #6 ;
+INFO  01:19:38,936 - #47 nizch
+INFO  01:19:38,936 - #9 [
+INFO  01:19:38,936 - #47 jedan
+INFO  01:19:38,936 - #10 ]
+INFO  01:19:38,937 - #7 =
+INFO  01:19:38,937 - #48 b
+INFO  01:19:38,937 - #6 ;
+INFO  01:19:38,937 - #47 nizch
+INFO  01:19:38,937 - #9 [
+INFO  01:19:38,937 - #47 pet
+INFO  01:19:38,937 - #37 -
+INFO  01:19:38,937 - #45 3
+INFO  01:19:38,963 - #10 ]
+INFO  01:19:38,963 - #7 =
+INFO  01:19:38,963 - #48 c
+INFO  01:19:38,964 - #6 ;
+INFO  01:19:38,964 - #21 print
+INFO  01:19:38,964 - #12 (
+INFO  01:19:38,964 - #47 nizch
+INFO  01:19:38,964 - #9 [
+INFO  01:19:38,964 - #45 1
+INFO  01:19:38,964 - #10 ]
+INFO  01:19:38,964 - #13 )
+INFO  01:19:38,964 - #6 ;
+INFO  01:19:38,964 - #21 print
+INFO  01:19:38,965 - #12 (
+INFO  01:19:38,965 - #47 eol
+INFO  01:19:38,965 - #13 )
+INFO  01:19:38,965 - #6 ;
+INFO  01:19:38,965 - #21 print
+INFO  01:19:38,965 - #12 (
+INFO  01:19:38,965 - #47 nizch
+INFO  01:19:38,965 - #9 [
+INFO  01:19:38,965 - #47 jedan
+INFO  01:19:38,966 - #38 *
+INFO  01:19:38,966 - #45 2
+INFO  01:19:38,966 - #10 ]
+INFO  01:19:38,966 - #13 )
+INFO  01:19:38,966 - #6 ;
+INFO  01:19:38,966 - #21 print
+INFO  01:19:38,966 - #12 (
+INFO  01:19:38,966 - #47 eol
+INFO  01:19:38,966 - #13 )
+INFO  01:19:38,966 - #6 ;
+INFO  01:19:38,966 - #21 print
+INFO  01:19:38,966 - #12 (
+INFO  01:19:38,967 - #47 ord
+INFO  01:19:38,967 - #12 (
+INFO  01:19:38,967 - #47 nizch
+INFO  01:19:38,997 - #9 [
+INFO  01:19:38,997 - #45 0
+INFO  01:19:38,997 - #10 ]
+INFO  01:19:38,997 - #13 )
+INFO  01:19:39,058 - #13 )
+INFO  01:19:39,058 - #6 ;
+INFO  01:19:39,059 - #21 print
+INFO  01:19:39,059 - #12 (
+INFO  01:19:39,059 - #47 nizch
+INFO  01:19:39,059 - #44 .
+INFO  01:19:39,059 - #41 length
+INFO  01:19:39,059 - #13 )
+INFO  01:19:39,060 - #6 ;
+INFO  01:19:39,060 - #21 print
+INFO  01:19:39,060 - #12 (
+INFO  01:19:39,060 - #47 niz
+INFO  01:19:39,060 - #44 .
+INFO  01:19:39,060 - #41 length
+INFO  01:19:39,060 - #13 )
+INFO  01:19:39,060 - #6 ;
+INFO  01:19:39,060 - #47 a
+INFO  01:19:39,060 - #7 =
+INFO  01:19:39,061 - #45 1
+INFO  01:19:39,061 - #6 ;
+INFO  01:19:39,061 - #20 read
+INFO  01:19:39,061 - #12 (
+INFO  01:19:39,061 - #47 bodovi
+INFO  01:19:39,061 - #13 )
+INFO  01:19:39,061 - #6 ;
+INFO  01:19:39,061 - #47 bodovi
+INFO  01:19:39,061 - #7 =
+INFO  01:19:39,061 - #37 -
+INFO  01:19:39,061 - #47 bodovi
+INFO  01:19:39,088 - #36 +
+INFO  01:19:39,089 - #12 (
+INFO  01:19:39,089 - #47 pet
+INFO  01:19:39,089 - #38 *
+INFO  01:19:39,089 - #47 a
+INFO  01:19:39,089 - #39 /
+INFO  01:19:39,089 - #45 2
+INFO  01:19:39,089 - #37 -
+INFO  01:19:39,089 - #47 nula
+INFO  01:19:39,089 - #13 )
+INFO  01:19:39,089 - #38 *
+INFO  01:19:39,090 - #47 bodovi
+INFO  01:19:39,090 - #37 -
+INFO  01:19:39,090 - #12 (
+INFO  01:19:39,090 - #45 3
+INFO  01:19:39,090 - #40 %
+INFO  01:19:39,090 - #45 2
+INFO  01:19:39,116 - #36 +
+INFO  01:19:39,116 - #45 3
+INFO  01:19:39,116 - #38 *
+INFO  01:19:39,116 - #45 2
+INFO  01:19:39,116 - #37 -
+INFO  01:19:39,116 - #45 7
+INFO  01:19:39,116 - #13 )
+INFO  01:19:39,117 - #6 ;
+INFO  01:19:39,117 - #21 print
+INFO  01:19:39,117 - #12 (
+INFO  01:19:39,117 - #47 bodovi
+INFO  01:19:39,117 - #13 )
+INFO  01:19:39,117 - #6 ;
+INFO  01:19:39,117 - #20 read
+INFO  01:19:39,117 - #12 (
+INFO  01:19:39,117 - #47 bodovi
+INFO  01:19:39,117 - #13 )
+INFO  01:19:39,117 - #6 ;
+INFO  01:19:39,117 - #47 bt
+INFO  01:19:39,117 - #7 =
+INFO  01:19:39,117 - #46 1
+INFO  01:19:39,118 - #6 ;
+INFO  01:19:39,118 - #21 print
+INFO  01:19:39,118 - #12 (
+INFO  01:19:39,118 - #47 bt
+INFO  01:19:39,118 - #28 ?
+INFO  01:19:39,178 - #47 bodovi
+INFO  01:19:39,179 - #25 :
+INFO  01:19:39,211 - #47 bodovi
+INFO  01:19:39,211 - #36 +
+INFO  01:19:39,211 - #45 10
+INFO  01:19:39,212 - #13 )
+INFO  01:19:39,212 - #6 ;
+INFO  01:19:39,212 - #21 print
+INFO  01:19:39,212 - #12 (
+INFO  01:19:39,212 - #46 0
+INFO  01:19:39,212 - #28 ?
+INFO  01:19:39,212 - #47 bodovi
+INFO  01:19:39,213 - #36 +
+INFO  01:19:39,213 - #45 20
+INFO  01:19:39,213 - #25 :
+INFO  01:19:39,213 - #47 bodovi
+INFO  01:19:39,213 - #36 +
+INFO  01:19:39,213 - #45 30
+INFO  01:19:39,213 - #13 )
+INFO  01:19:39,213 - #6 ;
+INFO  01:19:39,213 - #21 print
+INFO  01:19:39,213 - #12 (
+INFO  01:19:39,213 - #47 bodovi
+INFO  01:19:39,213 - #34 >
+INFO  01:19:39,214 - #45 10
+INFO  01:19:39,272 - #28 ?
+INFO  01:19:39,274 - #48 +
+INFO  01:19:39,275 - #25 :
+INFO  01:19:39,275 - #48 -
+INFO  01:19:39,275 - #13 )
+INFO  01:19:39,275 - #6 ;
+INFO  01:19:39,275 - #4 }
+INFO  01:19:39,275 - #4 }
+INFO  01:19:39,346 - Program(
+  ProgramName(
+   test301
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_var(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_const(
+          ConVarEnumDecList_const(
+            ConVarEnumDecList_const(
+              ConVarEnumDecList_enum(
+                ConVarEnumDecList_e(
+                ) [ConVarEnumDecList_e]
+                EnumDecList(
+                  EnumName(
+                   Broj
+                  ) [EnumName]
+                  EnumDecl_simple(
+                   NULA
+                  ) [EnumDecl_simple]
+                  EnumDeclMore_comma(
+                    EnumDecl_simple(
+                     JEDAN
+                    ) [EnumDecl_simple]
+                    EnumDeclMore_comma(
+                      EnumDecl_value(
+                       PET
+                       5
+                      ) [EnumDecl_value]
+                      EnumDeclMore_comma(
+                        EnumDecl_value(
+                         DESET
+                         10
+                        ) [EnumDecl_value]
+                        EnumDeclMore_e(
+                        ) [EnumDeclMore_e]
+                      ) [EnumDeclMore_comma]
+                    ) [EnumDeclMore_comma]
+                  ) [EnumDeclMore_comma]
+                ) [EnumDecList]
+              ) [ConVarEnumDecList_enum]
+              ConDecList(
+                Type(
+                 int
+                ) [Type]
+                ConDecl(
+                 nula
+                  Constant_number(
+                   0
+                  ) [Constant_number]
+                ) [ConDecl]
+                ConDeclMore_e(
+                ) [ConDeclMore_e]
+              ) [ConDecList]
+            ) [ConVarEnumDecList_const]
+            ConDecList(
+              Type(
+               int
+              ) [Type]
+              ConDecl(
+               jedan
+                Constant_number(
+                 1
+                ) [Constant_number]
+              ) [ConDecl]
+              ConDeclMore_e(
+              ) [ConDeclMore_e]
+            ) [ConDecList]
+          ) [ConVarEnumDecList_const]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pet
+              Constant_number(
+               5
+              ) [Constant_number]
+            ) [ConDecl]
+            ConDeclMore_e(
+            ) [ConDeclMore_e]
+          ) [ConDecList]
+        ) [ConVarEnumDecList_const]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_array(
+           niz
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDecl_array(
+         nizch
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDecList]
+    ) [ConVarEnumDecList_var]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       a
+      ) [VarDecl_var]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_more(
+          VarDecListMore_more(
+            VarDecListMore_more(
+              VarDecListMore_e(
+              ) [VarDecListMore_e]
+              VarDecList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_var(
+                 bodovi
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDecList]
+            ) [VarDecListMore_more]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_var(
+               temp
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDecList]
+          ) [VarDecListMore_more]
+          VarDecList(
+            Type(
+             Broj
+            ) [Type]
+            VarDecl_var(
+             nula
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               jedan
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclMore_comma]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        VarDecList(
+          Type(
+           bool
+          ) [Type]
+          VarDecl_var(
+           bt
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_more(
+          StatementList_more(
+            StatementList_more(
+              StatementList_more(
+                StatementList_more(
+                  StatementList_more(
+                    StatementList_more(
+                      StatementList_more(
+                        StatementList_more(
+                          StatementList_more(
+                            StatementList_more(
+                              StatementList_more(
+                                StatementList_more(
+                                  StatementList_more(
+                                    StatementList_more(
+                                      StatementList_more(
+                                        StatementList_more(
+                                          StatementList_more(
+                                            StatementList_more(
+                                              StatementList_more(
+                                                StatementList_more(
+                                                  StatementList_more(
+                                                    StatementList_more(
+                                                      StatementList_more(
+                                                        StatementList_more(
+                                                          StatementList_more(
+                                                            StatementList_more(
+                                                              StatementList_more(
+                                                                StatementList_more(
+                                                                  StatementList_more(
+                                                                    StatementList_more(
+                                                                      StatementList_more(
+                                                                        StatementList_more(
+                                                                          StatementList_more(
+                                                                            StatementList_more(
+                                                                              StatementList_more(
+                                                                                StatementList_more(
+                                                                                  StatementList_e(
+                                                                                  ) [StatementList_e]
+                                                                                  Statement_ds(
+                                                                                    DesignatorStatement_assign(
+                                                                                      Designator_var(
+                                                                                       nula
+                                                                                      ) [Designator_var]
+                                                                                      Assignop(
+                                                                                      ) [Assignop]
+                                                                                      Expr_add(
+                                                                                        AddExpr_term(
+                                                                                          Term(
+                                                                                            MulopFactorList_factor(
+                                                                                              Factor(
+                                                                                                Unary_e(
+                                                                                                ) [Unary_e]
+                                                                                                FactorSub_var(
+                                                                                                  Designator_enum(
+                                                                                                    DesignatorDot(
+                                                                                                     Broj
+                                                                                                    ) [DesignatorDot]
+                                                                                                   NULA
+                                                                                                  ) [Designator_enum]
+                                                                                                ) [FactorSub_var]
+                                                                                              ) [Factor]
+                                                                                            ) [MulopFactorList_factor]
+                                                                                          ) [Term]
+                                                                                        ) [AddExpr_term]
+                                                                                      ) [Expr_add]
+                                                                                    ) [DesignatorStatement_assign]
+                                                                                  ) [Statement_ds]
+                                                                                ) [StatementList_more]
+                                                                                Statement_ds(
+                                                                                  DesignatorStatement_assign(
+                                                                                    Designator_var(
+                                                                                     jedan
+                                                                                    ) [Designator_var]
+                                                                                    Assignop(
+                                                                                    ) [Assignop]
+                                                                                    Expr_add(
+                                                                                      AddExpr_term(
+                                                                                        Term(
+                                                                                          MulopFactorList_factor(
+                                                                                            Factor(
+                                                                                              Unary_e(
+                                                                                              ) [Unary_e]
+                                                                                              FactorSub_var(
+                                                                                                Designator_enum(
+                                                                                                  DesignatorDot(
+                                                                                                   Broj
+                                                                                                  ) [DesignatorDot]
+                                                                                                 JEDAN
+                                                                                                ) [Designator_enum]
+                                                                                              ) [FactorSub_var]
+                                                                                            ) [Factor]
+                                                                                          ) [MulopFactorList_factor]
+                                                                                        ) [Term]
+                                                                                      ) [AddExpr_term]
+                                                                                    ) [Expr_add]
+                                                                                  ) [DesignatorStatement_assign]
+                                                                                ) [Statement_ds]
+                                                                              ) [StatementList_more]
+                                                                              Statement_ds(
+                                                                                DesignatorStatement_assign(
+                                                                                  Designator_var(
+                                                                                   bodovi
+                                                                                  ) [Designator_var]
+                                                                                  Assignop(
+                                                                                  ) [Assignop]
+                                                                                  Expr_add(
+                                                                                    AddExpr_term(
+                                                                                      Term(
+                                                                                        MulopFactorList_factor(
+                                                                                          Factor(
+                                                                                            Unary_e(
+                                                                                            ) [Unary_e]
+                                                                                            FactorSub_n(
+                                                                                             0
+                                                                                            ) [FactorSub_n]
+                                                                                          ) [Factor]
+                                                                                        ) [MulopFactorList_factor]
+                                                                                      ) [Term]
+                                                                                    ) [AddExpr_term]
+                                                                                  ) [Expr_add]
+                                                                                ) [DesignatorStatement_assign]
+                                                                              ) [Statement_ds]
+                                                                            ) [StatementList_more]
+                                                                            Statement_ds(
+                                                                              DesignatorStatement_inc(
+                                                                                Designator_var(
+                                                                                 bodovi
+                                                                                ) [Designator_var]
+                                                                              ) [DesignatorStatement_inc]
+                                                                            ) [Statement_ds]
+                                                                          ) [StatementList_more]
+                                                                          Statement_ds(
+                                                                            DesignatorStatement_assign(
+                                                                              Designator_var(
+                                                                               bodovi
+                                                                              ) [Designator_var]
+                                                                              Assignop(
+                                                                              ) [Assignop]
+                                                                              Expr_add(
+                                                                                AddExpr_terms(
+                                                                                  AddExpr_term(
+                                                                                    Term(
+                                                                                      MulopFactorList_factor(
+                                                                                        Factor(
+                                                                                          Unary_e(
+                                                                                          ) [Unary_e]
+                                                                                          FactorSub_var(
+                                                                                            Designator_var(
+                                                                                             bodovi
+                                                                                            ) [Designator_var]
+                                                                                          ) [FactorSub_var]
+                                                                                        ) [Factor]
+                                                                                      ) [MulopFactorList_factor]
+                                                                                    ) [Term]
+                                                                                  ) [AddExpr_term]
+                                                                                  Addop_plus(
+                                                                                  ) [Addop_plus]
+                                                                                  Term(
+                                                                                    MulopFactorList_factor(
+                                                                                      Factor(
+                                                                                        Unary_e(
+                                                                                        ) [Unary_e]
+                                                                                        FactorSub_var(
+                                                                                          Designator_var(
+                                                                                           jedan
+                                                                                          ) [Designator_var]
+                                                                                        ) [FactorSub_var]
+                                                                                      ) [Factor]
+                                                                                    ) [MulopFactorList_factor]
+                                                                                  ) [Term]
+                                                                                ) [AddExpr_terms]
+                                                                              ) [Expr_add]
+                                                                            ) [DesignatorStatement_assign]
+                                                                          ) [Statement_ds]
+                                                                        ) [StatementList_more]
+                                                                        Statement_ds(
+                                                                          DesignatorStatement_assign(
+                                                                            Designator_var(
+                                                                             bodovi
+                                                                            ) [Designator_var]
+                                                                            Assignop(
+                                                                            ) [Assignop]
+                                                                            Expr_add(
+                                                                              AddExpr_term(
+                                                                                Term(
+                                                                                  MulopFactorList_mul(
+                                                                                    MulopFactorList_factor(
+                                                                                      Factor(
+                                                                                        Unary_e(
+                                                                                        ) [Unary_e]
+                                                                                        FactorSub_var(
+                                                                                          Designator_var(
+                                                                                           bodovi
+                                                                                          ) [Designator_var]
+                                                                                        ) [FactorSub_var]
+                                                                                      ) [Factor]
+                                                                                    ) [MulopFactorList_factor]
+                                                                                    Mulop_mul(
+                                                                                    ) [Mulop_mul]
+                                                                                    Factor(
+                                                                                      Unary_e(
+                                                                                      ) [Unary_e]
+                                                                                      FactorSub_var(
+                                                                                        Designator_var(
+                                                                                         pet
+                                                                                        ) [Designator_var]
+                                                                                      ) [FactorSub_var]
+                                                                                    ) [Factor]
+                                                                                  ) [MulopFactorList_mul]
+                                                                                ) [Term]
+                                                                              ) [AddExpr_term]
+                                                                            ) [Expr_add]
+                                                                          ) [DesignatorStatement_assign]
+                                                                        ) [Statement_ds]
+                                                                      ) [StatementList_more]
+                                                                      Statement_ds(
+                                                                        DesignatorStatement_dec(
+                                                                          Designator_var(
+                                                                           bodovi
+                                                                          ) [Designator_var]
+                                                                        ) [DesignatorStatement_dec]
+                                                                      ) [Statement_ds]
+                                                                    ) [StatementList_more]
+                                                                    Statement_print1(
+                                                                      Expr_add(
+                                                                        AddExpr_term(
+                                                                          Term(
+                                                                            MulopFactorList_factor(
+                                                                              Factor(
+                                                                                Unary_e(
+                                                                                ) [Unary_e]
+                                                                                FactorSub_var(
+                                                                                  Designator_var(
+                                                                                   bodovi
+                                                                                  ) [Designator_var]
+                                                                                ) [FactorSub_var]
+                                                                              ) [Factor]
+                                                                            ) [MulopFactorList_factor]
+                                                                          ) [Term]
+                                                                        ) [AddExpr_term]
+                                                                      ) [Expr_add]
+                                                                    ) [Statement_print1]
+                                                                  ) [StatementList_more]
+                                                                  Statement_print1(
+                                                                    Expr_add(
+                                                                      AddExpr_term(
+                                                                        Term(
+                                                                          MulopFactorList_factor(
+                                                                            Factor(
+                                                                              Unary_e(
+                                                                              ) [Unary_e]
+                                                                              FactorSub_var(
+                                                                                Designator_var(
+                                                                                 eol
+                                                                                ) [Designator_var]
+                                                                              ) [FactorSub_var]
+                                                                            ) [Factor]
+                                                                          ) [MulopFactorList_factor]
+                                                                        ) [Term]
+                                                                      ) [AddExpr_term]
+                                                                    ) [Expr_add]
+                                                                  ) [Statement_print1]
+                                                                ) [StatementList_more]
+                                                                Statement_ds(
+                                                                  DesignatorStatement_assign(
+                                                                    Designator_var(
+                                                                     niz
+                                                                    ) [Designator_var]
+                                                                    Assignop(
+                                                                    ) [Assignop]
+                                                                    Expr_add(
+                                                                      AddExpr_term(
+                                                                        Term(
+                                                                          MulopFactorList_factor(
+                                                                            Factor(
+                                                                              Unary_e(
+                                                                              ) [Unary_e]
+                                                                              FactorSub_new_array(
+                                                                                Type(
+                                                                                 int
+                                                                                ) [Type]
+                                                                                Expr_add(
+                                                                                  AddExpr_term(
+                                                                                    Term(
+                                                                                      MulopFactorList_factor(
+                                                                                        Factor(
+                                                                                          Unary_e(
+                                                                                          ) [Unary_e]
+                                                                                          FactorSub_n(
+                                                                                           3
+                                                                                          ) [FactorSub_n]
+                                                                                        ) [Factor]
+                                                                                      ) [MulopFactorList_factor]
+                                                                                    ) [Term]
+                                                                                  ) [AddExpr_term]
+                                                                                ) [Expr_add]
+                                                                              ) [FactorSub_new_array]
+                                                                            ) [Factor]
+                                                                          ) [MulopFactorList_factor]
+                                                                        ) [Term]
+                                                                      ) [AddExpr_term]
+                                                                    ) [Expr_add]
+                                                                  ) [DesignatorStatement_assign]
+                                                                ) [Statement_ds]
+                                                              ) [StatementList_more]
+                                                              Statement_ds(
+                                                                DesignatorStatement_assign(
+                                                                  Designator_elem(
+                                                                    DesignatorArrayName(
+                                                                     niz
+                                                                    ) [DesignatorArrayName]
+                                                                    Expr_add(
+                                                                      AddExpr_term(
+                                                                        Term(
+                                                                          MulopFactorList_factor(
+                                                                            Factor(
+                                                                              Unary_e(
+                                                                              ) [Unary_e]
+                                                                              FactorSub_var(
+                                                                                Designator_var(
+                                                                                 nula
+                                                                                ) [Designator_var]
+                                                                              ) [FactorSub_var]
+                                                                            ) [Factor]
+                                                                          ) [MulopFactorList_factor]
+                                                                        ) [Term]
+                                                                      ) [AddExpr_term]
+                                                                    ) [Expr_add]
+                                                                  ) [Designator_elem]
+                                                                  Assignop(
+                                                                  ) [Assignop]
+                                                                  Expr_add(
+                                                                    AddExpr_term(
+                                                                      Term(
+                                                                        MulopFactorList_factor(
+                                                                          Factor(
+                                                                            Unary_e(
+                                                                            ) [Unary_e]
+                                                                            FactorSub_n(
+                                                                             2
+                                                                            ) [FactorSub_n]
+                                                                          ) [Factor]
+                                                                        ) [MulopFactorList_factor]
+                                                                      ) [Term]
+                                                                    ) [AddExpr_term]
+                                                                  ) [Expr_add]
+                                                                ) [DesignatorStatement_assign]
+                                                              ) [Statement_ds]
+                                                            ) [StatementList_more]
+                                                            Statement_ds(
+                                                              DesignatorStatement_assign(
+                                                                Designator_elem(
+                                                                  DesignatorArrayName(
+                                                                   niz
+                                                                  ) [DesignatorArrayName]
+                                                                  Expr_add(
+                                                                    AddExpr_term(
+                                                                      Term(
+                                                                        MulopFactorList_factor(
+                                                                          Factor(
+                                                                            Unary_e(
+                                                                            ) [Unary_e]
+                                                                            FactorSub_var(
+                                                                              Designator_var(
+                                                                               jedan
+                                                                              ) [Designator_var]
+                                                                            ) [FactorSub_var]
+                                                                          ) [Factor]
+                                                                        ) [MulopFactorList_factor]
+                                                                      ) [Term]
+                                                                    ) [AddExpr_term]
+                                                                  ) [Expr_add]
+                                                                ) [Designator_elem]
+                                                                Assignop(
+                                                                ) [Assignop]
+                                                                Expr_add(
+                                                                  AddExpr_term(
+                                                                    Term(
+                                                                      MulopFactorList_factor(
+                                                                        Factor(
+                                                                          Unary_e(
+                                                                          ) [Unary_e]
+                                                                          FactorSub_n(
+                                                                           3
+                                                                          ) [FactorSub_n]
+                                                                        ) [Factor]
+                                                                      ) [MulopFactorList_factor]
+                                                                    ) [Term]
+                                                                  ) [AddExpr_term]
+                                                                ) [Expr_add]
+                                                              ) [DesignatorStatement_assign]
+                                                            ) [Statement_ds]
+                                                          ) [StatementList_more]
+                                                          Statement_ds(
+                                                            DesignatorStatement_assign(
+                                                              Designator_elem(
+                                                                DesignatorArrayName(
+                                                                 niz
+                                                                ) [DesignatorArrayName]
+                                                                Expr_add(
+                                                                  AddExpr_term(
+                                                                    Term(
+                                                                      MulopFactorList_factor(
+                                                                        Factor(
+                                                                          Unary_e(
+                                                                          ) [Unary_e]
+                                                                          FactorSub_var(
+                                                                            Designator_elem(
+                                                                              DesignatorArrayName(
+                                                                               niz
+                                                                              ) [DesignatorArrayName]
+                                                                              Expr_add(
+                                                                                AddExpr_term(
+                                                                                  Term(
+                                                                                    MulopFactorList_factor(
+                                                                                      Factor(
+                                                                                        Unary_e(
+                                                                                        ) [Unary_e]
+                                                                                        FactorSub_var(
+                                                                                          Designator_var(
+                                                                                           nula
+                                                                                          ) [Designator_var]
+                                                                                        ) [FactorSub_var]
+                                                                                      ) [Factor]
+                                                                                    ) [MulopFactorList_factor]
+                                                                                  ) [Term]
+                                                                                ) [AddExpr_term]
+                                                                              ) [Expr_add]
+                                                                            ) [Designator_elem]
+                                                                          ) [FactorSub_var]
+                                                                        ) [Factor]
+                                                                      ) [MulopFactorList_factor]
+                                                                    ) [Term]
+                                                                  ) [AddExpr_term]
+                                                                ) [Expr_add]
+                                                              ) [Designator_elem]
+                                                              Assignop(
+                                                              ) [Assignop]
+                                                              Expr_add(
+                                                                AddExpr_term(
+                                                                  Term(
+                                                                    MulopFactorList_mul(
+                                                                      MulopFactorList_factor(
+                                                                        Factor(
+                                                                          Unary_e(
+                                                                          ) [Unary_e]
+                                                                          FactorSub_var(
+                                                                            Designator_elem(
+                                                                              DesignatorArrayName(
+                                                                               niz
+                                                                              ) [DesignatorArrayName]
+                                                                              Expr_add(
+                                                                                AddExpr_term(
+                                                                                  Term(
+                                                                                    MulopFactorList_factor(
+                                                                                      Factor(
+                                                                                        Unary_e(
+                                                                                        ) [Unary_e]
+                                                                                        FactorSub_n(
+                                                                                         1
+                                                                                        ) [FactorSub_n]
+                                                                                      ) [Factor]
+                                                                                    ) [MulopFactorList_factor]
+                                                                                  ) [Term]
+                                                                                ) [AddExpr_term]
+                                                                              ) [Expr_add]
+                                                                            ) [Designator_elem]
+                                                                          ) [FactorSub_var]
+                                                                        ) [Factor]
+                                                                      ) [MulopFactorList_factor]
+                                                                      Mulop_mul(
+                                                                      ) [Mulop_mul]
+                                                                      Factor(
+                                                                        Unary_e(
+                                                                        ) [Unary_e]
+                                                                        FactorSub_n(
+                                                                         4
+                                                                        ) [FactorSub_n]
+                                                                      ) [Factor]
+                                                                    ) [MulopFactorList_mul]
+                                                                  ) [Term]
+                                                                ) [AddExpr_term]
+                                                              ) [Expr_add]
+                                                            ) [DesignatorStatement_assign]
+                                                          ) [Statement_ds]
+                                                        ) [StatementList_more]
+                                                        Statement_ds(
+                                                          DesignatorStatement_assign(
+                                                            Designator_var(
+                                                             bodovi
+                                                            ) [Designator_var]
+                                                            Assignop(
+                                                            ) [Assignop]
+                                                            Expr_add(
+                                                              AddExpr_term(
+                                                                Term(
+                                                                  MulopFactorList_mul(
+                                                                    MulopFactorList_factor(
+                                                                      Factor(
+                                                                        Unary_e(
+                                                                        ) [Unary_e]
+                                                                        FactorSub_var(
+                                                                          Designator_elem(
+                                                                            DesignatorArrayName(
+                                                                             niz
+                                                                            ) [DesignatorArrayName]
+                                                                            Expr_add(
+                                                                              AddExpr_term(
+                                                                                Term(
+                                                                                  MulopFactorList_factor(
+                                                                                    Factor(
+                                                                                      Unary_e(
+                                                                                      ) [Unary_e]
+                                                                                      FactorSub_n(
+                                                                                       2
+                                                                                      ) [FactorSub_n]
+                                                                                    ) [Factor]
+                                                                                  ) [MulopFactorList_factor]
+                                                                                ) [Term]
+                                                                              ) [AddExpr_term]
+                                                                            ) [Expr_add]
+                                                                          ) [Designator_elem]
+                                                                        ) [FactorSub_var]
+                                                                      ) [Factor]
+                                                                    ) [MulopFactorList_factor]
+                                                                    Mulop_div(
+                                                                    ) [Mulop_div]
+                                                                    Factor(
+                                                                      Unary_e(
+                                                                      ) [Unary_e]
+                                                                      FactorSub_var(
+                                                                        Designator_elem(
+                                                                          DesignatorArrayName(
+                                                                           niz
+                                                                          ) [DesignatorArrayName]
+                                                                          Expr_add(
+                                                                            AddExpr_term(
+                                                                              Term(
+                                                                                MulopFactorList_factor(
+                                                                                  Factor(
+                                                                                    Unary_e(
+                                                                                    ) [Unary_e]
+                                                                                    FactorSub_n(
+                                                                                     0
+                                                                                    ) [FactorSub_n]
+                                                                                  ) [Factor]
+                                                                                ) [MulopFactorList_factor]
+                                                                              ) [Term]
+                                                                            ) [AddExpr_term]
+                                                                          ) [Expr_add]
+                                                                        ) [Designator_elem]
+                                                                      ) [FactorSub_var]
+                                                                    ) [Factor]
+                                                                  ) [MulopFactorList_mul]
+                                                                ) [Term]
+                                                              ) [AddExpr_term]
+                                                            ) [Expr_add]
+                                                          ) [DesignatorStatement_assign]
+                                                        ) [Statement_ds]
+                                                      ) [StatementList_more]
+                                                      Statement_print1(
+                                                        Expr_add(
+                                                          AddExpr_term(
+                                                            Term(
+                                                              MulopFactorList_factor(
+                                                                Factor(
+                                                                  Unary_e(
+                                                                  ) [Unary_e]
+                                                                  FactorSub_var(
+                                                                    Designator_var(
+                                                                     bodovi
+                                                                    ) [Designator_var]
+                                                                  ) [FactorSub_var]
+                                                                ) [Factor]
+                                                              ) [MulopFactorList_factor]
+                                                            ) [Term]
+                                                          ) [AddExpr_term]
+                                                        ) [Expr_add]
+                                                      ) [Statement_print1]
+                                                    ) [StatementList_more]
+                                                    Statement_print1(
+                                                      Expr_add(
+                                                        AddExpr_term(
+                                                          Term(
+                                                            MulopFactorList_factor(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                FactorSub_var(
+                                                                  Designator_var(
+                                                                   eol
+                                                                  ) [Designator_var]
+                                                                ) [FactorSub_var]
+                                                              ) [Factor]
+                                                            ) [MulopFactorList_factor]
+                                                          ) [Term]
+                                                        ) [AddExpr_term]
+                                                      ) [Expr_add]
+                                                    ) [Statement_print1]
+                                                  ) [StatementList_more]
+                                                  Statement_print1(
+                                                    Expr_add(
+                                                      AddExpr_term(
+                                                        Term(
+                                                          MulopFactorList_factor(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FactorSub_var(
+                                                                Designator_elem(
+                                                                  DesignatorArrayName(
+                                                                   niz
+                                                                  ) [DesignatorArrayName]
+                                                                  Expr_add(
+                                                                    AddExpr_term(
+                                                                      Term(
+                                                                        MulopFactorList_factor(
+                                                                          Factor(
+                                                                            Unary_e(
+                                                                            ) [Unary_e]
+                                                                            FactorSub_n(
+                                                                             2
+                                                                            ) [FactorSub_n]
+                                                                          ) [Factor]
+                                                                        ) [MulopFactorList_factor]
+                                                                      ) [Term]
+                                                                    ) [AddExpr_term]
+                                                                  ) [Expr_add]
+                                                                ) [Designator_elem]
+                                                              ) [FactorSub_var]
+                                                            ) [Factor]
+                                                          ) [MulopFactorList_factor]
+                                                        ) [Term]
+                                                      ) [AddExpr_term]
+                                                    ) [Expr_add]
+                                                  ) [Statement_print1]
+                                                ) [StatementList_more]
+                                                Statement_print1(
+                                                  Expr_add(
+                                                    AddExpr_term(
+                                                      Term(
+                                                        MulopFactorList_factor(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FactorSub_var(
+                                                              Designator_var(
+                                                               eol
+                                                              ) [Designator_var]
+                                                            ) [FactorSub_var]
+                                                          ) [Factor]
+                                                        ) [MulopFactorList_factor]
+                                                      ) [Term]
+                                                    ) [AddExpr_term]
+                                                  ) [Expr_add]
+                                                ) [Statement_print1]
+                                              ) [StatementList_more]
+                                              Statement_ds(
+                                                DesignatorStatement_assign(
+                                                  Designator_var(
+                                                   nizch
+                                                  ) [Designator_var]
+                                                  Assignop(
+                                                  ) [Assignop]
+                                                  Expr_add(
+                                                    AddExpr_term(
+                                                      Term(
+                                                        MulopFactorList_factor(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FactorSub_new_array(
+                                                              Type(
+                                                               char
+                                                              ) [Type]
+                                                              Expr_add(
+                                                                AddExpr_term(
+                                                                  Term(
+                                                                    MulopFactorList_factor(
+                                                                      Factor(
+                                                                        Unary_e(
+                                                                        ) [Unary_e]
+                                                                        FactorSub_n(
+                                                                         3
+                                                                        ) [FactorSub_n]
+                                                                      ) [Factor]
+                                                                    ) [MulopFactorList_factor]
+                                                                  ) [Term]
+                                                                ) [AddExpr_term]
+                                                              ) [Expr_add]
+                                                            ) [FactorSub_new_array]
+                                                          ) [Factor]
+                                                        ) [MulopFactorList_factor]
+                                                      ) [Term]
+                                                    ) [AddExpr_term]
+                                                  ) [Expr_add]
+                                                ) [DesignatorStatement_assign]
+                                              ) [Statement_ds]
+                                            ) [StatementList_more]
+                                            Statement_ds(
+                                              DesignatorStatement_assign(
+                                                Designator_elem(
+                                                  DesignatorArrayName(
+                                                   nizch
+                                                  ) [DesignatorArrayName]
+                                                  Expr_add(
+                                                    AddExpr_term(
+                                                      Term(
+                                                        MulopFactorList_factor(
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FactorSub_n(
+                                                             0
+                                                            ) [FactorSub_n]
+                                                          ) [Factor]
+                                                        ) [MulopFactorList_factor]
+                                                      ) [Term]
+                                                    ) [AddExpr_term]
+                                                  ) [Expr_add]
+                                                ) [Designator_elem]
+                                                Assignop(
+                                                ) [Assignop]
+                                                Expr_add(
+                                                  AddExpr_term(
+                                                    Term(
+                                                      MulopFactorList_factor(
+                                                        Factor(
+                                                          Unary_e(
+                                                          ) [Unary_e]
+                                                          FactorSub_c(
+                                                           a
+                                                          ) [FactorSub_c]
+                                                        ) [Factor]
+                                                      ) [MulopFactorList_factor]
+                                                    ) [Term]
+                                                  ) [AddExpr_term]
+                                                ) [Expr_add]
+                                              ) [DesignatorStatement_assign]
+                                            ) [Statement_ds]
+                                          ) [StatementList_more]
+                                          Statement_ds(
+                                            DesignatorStatement_assign(
+                                              Designator_elem(
+                                                DesignatorArrayName(
+                                                 nizch
+                                                ) [DesignatorArrayName]
+                                                Expr_add(
+                                                  AddExpr_term(
+                                                    Term(
+                                                      MulopFactorList_factor(
+                                                        Factor(
+                                                          Unary_e(
+                                                          ) [Unary_e]
+                                                          FactorSub_var(
+                                                            Designator_var(
+                                                             jedan
+                                                            ) [Designator_var]
+                                                          ) [FactorSub_var]
+                                                        ) [Factor]
+                                                      ) [MulopFactorList_factor]
+                                                    ) [Term]
+                                                  ) [AddExpr_term]
+                                                ) [Expr_add]
+                                              ) [Designator_elem]
+                                              Assignop(
+                                              ) [Assignop]
+                                              Expr_add(
+                                                AddExpr_term(
+                                                  Term(
+                                                    MulopFactorList_factor(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        FactorSub_c(
+                                                         b
+                                                        ) [FactorSub_c]
+                                                      ) [Factor]
+                                                    ) [MulopFactorList_factor]
+                                                  ) [Term]
+                                                ) [AddExpr_term]
+                                              ) [Expr_add]
+                                            ) [DesignatorStatement_assign]
+                                          ) [Statement_ds]
+                                        ) [StatementList_more]
+                                        Statement_ds(
+                                          DesignatorStatement_assign(
+                                            Designator_elem(
+                                              DesignatorArrayName(
+                                               nizch
+                                              ) [DesignatorArrayName]
+                                              Expr_add(
+                                                AddExpr_terms(
+                                                  AddExpr_term(
+                                                    Term(
+                                                      MulopFactorList_factor(
+                                                        Factor(
+                                                          Unary_e(
+                                                          ) [Unary_e]
+                                                          FactorSub_var(
+                                                            Designator_var(
+                                                             pet
+                                                            ) [Designator_var]
+                                                          ) [FactorSub_var]
+                                                        ) [Factor]
+                                                      ) [MulopFactorList_factor]
+                                                    ) [Term]
+                                                  ) [AddExpr_term]
+                                                  Addop_minus(
+                                                  ) [Addop_minus]
+                                                  Term(
+                                                    MulopFactorList_factor(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        FactorSub_n(
+                                                         3
+                                                        ) [FactorSub_n]
+                                                      ) [Factor]
+                                                    ) [MulopFactorList_factor]
+                                                  ) [Term]
+                                                ) [AddExpr_terms]
+                                              ) [Expr_add]
+                                            ) [Designator_elem]
+                                            Assignop(
+                                            ) [Assignop]
+                                            Expr_add(
+                                              AddExpr_term(
+                                                Term(
+                                                  MulopFactorList_factor(
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FactorSub_c(
+                                                       c
+                                                      ) [FactorSub_c]
+                                                    ) [Factor]
+                                                  ) [MulopFactorList_factor]
+                                                ) [Term]
+                                              ) [AddExpr_term]
+                                            ) [Expr_add]
+                                          ) [DesignatorStatement_assign]
+                                        ) [Statement_ds]
+                                      ) [StatementList_more]
+                                      Statement_print1(
+                                        Expr_add(
+                                          AddExpr_term(
+                                            Term(
+                                              MulopFactorList_factor(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FactorSub_var(
+                                                    Designator_elem(
+                                                      DesignatorArrayName(
+                                                       nizch
+                                                      ) [DesignatorArrayName]
+                                                      Expr_add(
+                                                        AddExpr_term(
+                                                          Term(
+                                                            MulopFactorList_factor(
+                                                              Factor(
+                                                                Unary_e(
+                                                                ) [Unary_e]
+                                                                FactorSub_n(
+                                                                 1
+                                                                ) [FactorSub_n]
+                                                              ) [Factor]
+                                                            ) [MulopFactorList_factor]
+                                                          ) [Term]
+                                                        ) [AddExpr_term]
+                                                      ) [Expr_add]
+                                                    ) [Designator_elem]
+                                                  ) [FactorSub_var]
+                                                ) [Factor]
+                                              ) [MulopFactorList_factor]
+                                            ) [Term]
+                                          ) [AddExpr_term]
+                                        ) [Expr_add]
+                                      ) [Statement_print1]
+                                    ) [StatementList_more]
+                                    Statement_print1(
+                                      Expr_add(
+                                        AddExpr_term(
+                                          Term(
+                                            MulopFactorList_factor(
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                FactorSub_var(
+                                                  Designator_var(
+                                                   eol
+                                                  ) [Designator_var]
+                                                ) [FactorSub_var]
+                                              ) [Factor]
+                                            ) [MulopFactorList_factor]
+                                          ) [Term]
+                                        ) [AddExpr_term]
+                                      ) [Expr_add]
+                                    ) [Statement_print1]
+                                  ) [StatementList_more]
+                                  Statement_print1(
+                                    Expr_add(
+                                      AddExpr_term(
+                                        Term(
+                                          MulopFactorList_factor(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              FactorSub_var(
+                                                Designator_elem(
+                                                  DesignatorArrayName(
+                                                   nizch
+                                                  ) [DesignatorArrayName]
+                                                  Expr_add(
+                                                    AddExpr_term(
+                                                      Term(
+                                                        MulopFactorList_mul(
+                                                          MulopFactorList_factor(
+                                                            Factor(
+                                                              Unary_e(
+                                                              ) [Unary_e]
+                                                              FactorSub_var(
+                                                                Designator_var(
+                                                                 jedan
+                                                                ) [Designator_var]
+                                                              ) [FactorSub_var]
+                                                            ) [Factor]
+                                                          ) [MulopFactorList_factor]
+                                                          Mulop_mul(
+                                                          ) [Mulop_mul]
+                                                          Factor(
+                                                            Unary_e(
+                                                            ) [Unary_e]
+                                                            FactorSub_n(
+                                                             2
+                                                            ) [FactorSub_n]
+                                                          ) [Factor]
+                                                        ) [MulopFactorList_mul]
+                                                      ) [Term]
+                                                    ) [AddExpr_term]
+                                                  ) [Expr_add]
+                                                ) [Designator_elem]
+                                              ) [FactorSub_var]
+                                            ) [Factor]
+                                          ) [MulopFactorList_factor]
+                                        ) [Term]
+                                      ) [AddExpr_term]
+                                    ) [Expr_add]
+                                  ) [Statement_print1]
+                                ) [StatementList_more]
+                                Statement_print1(
+                                  Expr_add(
+                                    AddExpr_term(
+                                      Term(
+                                        MulopFactorList_factor(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FactorSub_var(
+                                              Designator_var(
+                                               eol
+                                              ) [Designator_var]
+                                            ) [FactorSub_var]
+                                          ) [Factor]
+                                        ) [MulopFactorList_factor]
+                                      ) [Term]
+                                    ) [AddExpr_term]
+                                  ) [Expr_add]
+                                ) [Statement_print1]
+                              ) [StatementList_more]
+                              Statement_print1(
+                                Expr_add(
+                                  AddExpr_term(
+                                    Term(
+                                      MulopFactorList_factor(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FactorSub_meth(
+                                            Designator_var(
+                                             ord
+                                            ) [Designator_var]
+                                            ActParList_rec(
+                                              ActParListBegin(
+                                              ) [ActParListBegin]
+                                              ActPar(
+                                                Expr_add(
+                                                  AddExpr_term(
+                                                    Term(
+                                                      MulopFactorList_factor(
+                                                        Factor(
+                                                          Unary_e(
+                                                          ) [Unary_e]
+                                                          FactorSub_var(
+                                                            Designator_elem(
+                                                              DesignatorArrayName(
+                                                               nizch
+                                                              ) [DesignatorArrayName]
+                                                              Expr_add(
+                                                                AddExpr_term(
+                                                                  Term(
+                                                                    MulopFactorList_factor(
+                                                                      Factor(
+                                                                        Unary_e(
+                                                                        ) [Unary_e]
+                                                                        FactorSub_n(
+                                                                         0
+                                                                        ) [FactorSub_n]
+                                                                      ) [Factor]
+                                                                    ) [MulopFactorList_factor]
+                                                                  ) [Term]
+                                                                ) [AddExpr_term]
+                                                              ) [Expr_add]
+                                                            ) [Designator_elem]
+                                                          ) [FactorSub_var]
+                                                        ) [Factor]
+                                                      ) [MulopFactorList_factor]
+                                                    ) [Term]
+                                                  ) [AddExpr_term]
+                                                ) [Expr_add]
+                                              ) [ActPar]
+                                              ActParMore_e(
+                                              ) [ActParMore_e]
+                                            ) [ActParList_rec]
+                                          ) [FactorSub_meth]
+                                        ) [Factor]
+                                      ) [MulopFactorList_factor]
+                                    ) [Term]
+                                  ) [AddExpr_term]
+                                ) [Expr_add]
+                              ) [Statement_print1]
+                            ) [StatementList_more]
+                            Statement_print1(
+                              Expr_add(
+                                AddExpr_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FactorSub_var(
+                                          Designator_length(
+                                            DesignatorDot(
+                                             nizch
+                                            ) [DesignatorDot]
+                                          ) [Designator_length]
+                                        ) [FactorSub_var]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddExpr_term]
+                              ) [Expr_add]
+                            ) [Statement_print1]
+                          ) [StatementList_more]
+                          Statement_print1(
+                            Expr_add(
+                              AddExpr_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_var(
+                                        Designator_length(
+                                          DesignatorDot(
+                                           niz
+                                          ) [DesignatorDot]
+                                        ) [Designator_length]
+                                      ) [FactorSub_var]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddExpr_term]
+                            ) [Expr_add]
+                          ) [Statement_print1]
+                        ) [StatementList_more]
+                        Statement_ds(
+                          DesignatorStatement_assign(
+                            Designator_var(
+                             a
+                            ) [Designator_var]
+                            Assignop(
+                            ) [Assignop]
+                            Expr_add(
+                              AddExpr_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_n(
+                                       1
+                                      ) [FactorSub_n]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddExpr_term]
+                            ) [Expr_add]
+                          ) [DesignatorStatement_assign]
+                        ) [Statement_ds]
+                      ) [StatementList_more]
+                      Statement_read(
+                        Designator_var(
+                         bodovi
+                        ) [Designator_var]
+                      ) [Statement_read]
+                    ) [StatementList_more]
+                    Statement_ds(
+                      DesignatorStatement_assign(
+                        Designator_var(
+                         bodovi
+                        ) [Designator_var]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_add(
+                          AddExpr_terms(
+                            AddExpr_terms(
+                              AddExpr_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_m(
+                                      ) [Unary_m]
+                                      FactorSub_var(
+                                        Designator_var(
+                                         bodovi
+                                        ) [Designator_var]
+                                      ) [FactorSub_var]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddExpr_term]
+                              Addop_plus(
+                              ) [Addop_plus]
+                              Term(
+                                MulopFactorList_mul(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_expr(
+                                        Expr_add(
+                                          AddExpr_terms(
+                                            AddExpr_term(
+                                              Term(
+                                                MulopFactorList_mul(
+                                                  MulopFactorList_mul(
+                                                    MulopFactorList_factor(
+                                                      Factor(
+                                                        Unary_e(
+                                                        ) [Unary_e]
+                                                        FactorSub_var(
+                                                          Designator_var(
+                                                           pet
+                                                          ) [Designator_var]
+                                                        ) [FactorSub_var]
+                                                      ) [Factor]
+                                                    ) [MulopFactorList_factor]
+                                                    Mulop_mul(
+                                                    ) [Mulop_mul]
+                                                    Factor(
+                                                      Unary_e(
+                                                      ) [Unary_e]
+                                                      FactorSub_var(
+                                                        Designator_var(
+                                                         a
+                                                        ) [Designator_var]
+                                                      ) [FactorSub_var]
+                                                    ) [Factor]
+                                                  ) [MulopFactorList_mul]
+                                                  Mulop_div(
+                                                  ) [Mulop_div]
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FactorSub_n(
+                                                     2
+                                                    ) [FactorSub_n]
+                                                  ) [Factor]
+                                                ) [MulopFactorList_mul]
+                                              ) [Term]
+                                            ) [AddExpr_term]
+                                            Addop_minus(
+                                            ) [Addop_minus]
+                                            Term(
+                                              MulopFactorList_factor(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FactorSub_var(
+                                                    Designator_var(
+                                                     nula
+                                                    ) [Designator_var]
+                                                  ) [FactorSub_var]
+                                                ) [Factor]
+                                              ) [MulopFactorList_factor]
+                                            ) [Term]
+                                          ) [AddExpr_terms]
+                                        ) [Expr_add]
+                                      ) [FactorSub_expr]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                  Mulop_mul(
+                                  ) [Mulop_mul]
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_var(
+                                      Designator_var(
+                                       bodovi
+                                      ) [Designator_var]
+                                    ) [FactorSub_var]
+                                  ) [Factor]
+                                ) [MulopFactorList_mul]
+                              ) [Term]
+                            ) [AddExpr_terms]
+                            Addop_minus(
+                            ) [Addop_minus]
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_expr(
+                                    Expr_add(
+                                      AddExpr_terms(
+                                        AddExpr_terms(
+                                          AddExpr_term(
+                                            Term(
+                                              MulopFactorList_mul(
+                                                MulopFactorList_factor(
+                                                  Factor(
+                                                    Unary_e(
+                                                    ) [Unary_e]
+                                                    FactorSub_n(
+                                                     3
+                                                    ) [FactorSub_n]
+                                                  ) [Factor]
+                                                ) [MulopFactorList_factor]
+                                                Mulop_mod(
+                                                ) [Mulop_mod]
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FactorSub_n(
+                                                   2
+                                                  ) [FactorSub_n]
+                                                ) [Factor]
+                                              ) [MulopFactorList_mul]
+                                            ) [Term]
+                                          ) [AddExpr_term]
+                                          Addop_plus(
+                                          ) [Addop_plus]
+                                          Term(
+                                            MulopFactorList_mul(
+                                              MulopFactorList_factor(
+                                                Factor(
+                                                  Unary_e(
+                                                  ) [Unary_e]
+                                                  FactorSub_n(
+                                                   3
+                                                  ) [FactorSub_n]
+                                                ) [Factor]
+                                              ) [MulopFactorList_factor]
+                                              Mulop_mul(
+                                              ) [Mulop_mul]
+                                              Factor(
+                                                Unary_e(
+                                                ) [Unary_e]
+                                                FactorSub_n(
+                                                 2
+                                                ) [FactorSub_n]
+                                              ) [Factor]
+                                            ) [MulopFactorList_mul]
+                                          ) [Term]
+                                        ) [AddExpr_terms]
+                                        Addop_minus(
+                                        ) [Addop_minus]
+                                        Term(
+                                          MulopFactorList_factor(
+                                            Factor(
+                                              Unary_e(
+                                              ) [Unary_e]
+                                              FactorSub_n(
+                                               7
+                                              ) [FactorSub_n]
+                                            ) [Factor]
+                                          ) [MulopFactorList_factor]
+                                        ) [Term]
+                                      ) [AddExpr_terms]
+                                    ) [Expr_add]
+                                  ) [FactorSub_expr]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddExpr_terms]
+                        ) [Expr_add]
+                      ) [DesignatorStatement_assign]
+                    ) [Statement_ds]
+                  ) [StatementList_more]
+                  Statement_print1(
+                    Expr_add(
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_var(
+                                Designator_var(
+                                 bodovi
+                                ) [Designator_var]
+                              ) [FactorSub_var]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                    ) [Expr_add]
+                  ) [Statement_print1]
+                ) [StatementList_more]
+                Statement_read(
+                  Designator_var(
+                   bodovi
+                  ) [Designator_var]
+                ) [Statement_read]
+              ) [StatementList_more]
+              Statement_ds(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   bt
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_add(
+                    AddExpr_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_b(
+                             1
+                            ) [FactorSub_b]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddExpr_term]
+                  ) [Expr_add]
+                ) [DesignatorStatement_assign]
+              ) [Statement_ds]
+            ) [StatementList_more]
+            Statement_print1(
+              Expr_condition(
+                Condition(
+                  CondTermList_term(
+                    CondTerm(
+                      CondFactList_fact(
+                        CondFact_expr(
+                          AddExpr_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_var(
+                                    Designator_var(
+                                     bt
+                                    ) [Designator_var]
+                                  ) [FactorSub_var]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddExpr_term]
+                        ) [CondFact_expr]
+                      ) [CondFactList_fact]
+                    ) [CondTerm]
+                  ) [CondTermList_term]
+                ) [Condition]
+                Expr_add(
+                  AddExpr_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             bodovi
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddExpr_term]
+                ) [Expr_add]
+                TernaryElse(
+                ) [TernaryElse]
+                Expr_add(
+                  AddExpr_terms(
+                    AddExpr_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_var(
+                              Designator_var(
+                               bodovi
+                              ) [Designator_var]
+                            ) [FactorSub_var]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddExpr_term]
+                    Addop_plus(
+                    ) [Addop_plus]
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           10
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddExpr_terms]
+                ) [Expr_add]
+              ) [Expr_condition]
+            ) [Statement_print1]
+          ) [StatementList_more]
+          Statement_print1(
+            Expr_condition(
+              Condition(
+                CondTermList_term(
+                  CondTerm(
+                    CondFactList_fact(
+                      CondFact_expr(
+                        AddExpr_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FactorSub_b(
+                                 0
+                                ) [FactorSub_b]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddExpr_term]
+                      ) [CondFact_expr]
+                    ) [CondFactList_fact]
+                  ) [CondTerm]
+                ) [CondTermList_term]
+              ) [Condition]
+              Expr_add(
+                AddExpr_terms(
+                  AddExpr_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             bodovi
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddExpr_term]
+                  Addop_plus(
+                  ) [Addop_plus]
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         20
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddExpr_terms]
+              ) [Expr_add]
+              TernaryElse(
+              ) [TernaryElse]
+              Expr_add(
+                AddExpr_terms(
+                  AddExpr_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             bodovi
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddExpr_term]
+                  Addop_plus(
+                  ) [Addop_plus]
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         30
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddExpr_terms]
+              ) [Expr_add]
+            ) [Expr_condition]
+          ) [Statement_print1]
+        ) [StatementList_more]
+        Statement_print1(
+          Expr_condition(
+            Condition(
+              CondTermList_term(
+                CondTerm(
+                  CondFactList_fact(
+                    CondFact_rel(
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_var(
+                                Designator_var(
+                                 bodovi
+                                ) [Designator_var]
+                              ) [FactorSub_var]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                      Relop_gt(
+                      ) [Relop_gt]
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_n(
+                               10
+                              ) [FactorSub_n]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                    ) [CondFact_rel]
+                  ) [CondFactList_fact]
+                ) [CondTerm]
+              ) [CondTermList_term]
+            ) [Condition]
+            Expr_add(
+              AddExpr_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_c(
+                       +
+                      ) [FactorSub_c]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddExpr_term]
+            ) [Expr_add]
+            TernaryElse(
+            ) [TernaryElse]
+            Expr_add(
+              AddExpr_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_c(
+                       -
+                      ) [FactorSub_c]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddExpr_term]
+            ) [Expr_add]
+          ) [Expr_condition]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  01:19:39,360 - =====================================================================
+INFO  01:19:39,393 - Pretraga na 23(nula), nadjeno Var nula: enum, 2, 1 na liniji 23
+INFO  01:19:39,394 - Pretraga na 23(Broj.NULA), nadjeno Con NULA: int, 0, 1 na liniji 23
+INFO  01:19:39,394 - Pretraga na 24(jedan), nadjeno Var jedan: enum, 3, 1 na liniji 24
+INFO  01:19:39,394 - Pretraga na 24(Broj.JEDAN), nadjeno Con JEDAN: int, 1, 1 na liniji 24
+INFO  01:19:39,394 - Pretraga na 25(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 25
+INFO  01:19:39,394 - Pretraga na 26(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 26
+INFO  01:19:39,394 - Pretraga na 26(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 26
+INFO  01:19:39,394 - Pretraga na 27(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 27
+INFO  01:19:39,394 - Pretraga na 27(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 27
+INFO  01:19:39,394 - Pretraga na 27(jedan), nadjeno Var jedan: enum, 3, 1 na liniji 27
+INFO  01:19:39,394 - Pretraga na 28(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 28
+INFO  01:19:39,394 - Pretraga na 28(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 28
+INFO  01:19:39,394 - Pretraga na 28(pet), nadjeno Con pet: int, 5, 0 na liniji 28
+INFO  01:19:39,394 - Pretraga na 29(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 29
+INFO  01:19:39,394 - Pretraga na 29(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 29
+INFO  01:19:39,394 - Pretraga na 30(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 30
+INFO  01:19:39,395 - Pretraga na 31(eol), nadjeno Con eol: char, 10, 0 na liniji 31
+INFO  01:19:39,395 - Pretraga na 33(niz), nadjeno Var niz: Arr of int, 0, 0 na liniji 33
+INFO  01:19:39,395 - Pretraga na 34(nula), nadjeno Var nula: enum, 2, 1 na liniji 34
+INFO  01:19:39,395 - Pretraga na 34(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 34
+INFO  01:19:39,395 - Pretraga na 35(jedan), nadjeno Var jedan: enum, 3, 1 na liniji 35
+INFO  01:19:39,395 - Pretraga na 35(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 35
+INFO  01:19:39,395 - Pretraga na 36(nula), nadjeno Var nula: enum, 2, 1 na liniji 36
+INFO  01:19:39,395 - Pretraga na 36(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 36
+INFO  01:19:39,395 - Pretraga na 36(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 36
+INFO  01:19:39,395 - Pretraga na 36(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 36
+INFO  01:19:39,395 - Pretraga na 37(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 37
+INFO  01:19:39,395 - Pretraga na 37(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 37
+INFO  01:19:39,395 - Pretraga na 37(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 37
+INFO  01:19:39,395 - Pretraga na 38(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 38
+INFO  01:19:39,395 - Pretraga na 39(eol), nadjeno Con eol: char, 10, 0 na liniji 39
+INFO  01:19:39,395 - Pretraga na 40(niz), nadjeno Elem niz[$]: int, -1, -1 na liniji 40
+INFO  01:19:39,395 - Pretraga na 41(eol), nadjeno Con eol: char, 10, 0 na liniji 41
+INFO  01:19:39,395 - Pretraga na 43(nizch), nadjeno Var nizch: Arr of char, 1, 0 na liniji 43
+INFO  01:19:39,395 - Pretraga na 44(nizch), nadjeno Elem nizch[$]: char, -1, -1 na liniji 44
+INFO  01:19:39,396 - Pretraga na 45(jedan), nadjeno Var jedan: enum, 3, 1 na liniji 45
+INFO  01:19:39,396 - Pretraga na 45(nizch), nadjeno Elem nizch[$]: char, -1, -1 na liniji 45
+INFO  01:19:39,396 - Pretraga na 46(pet), nadjeno Con pet: int, 5, 0 na liniji 46
+INFO  01:19:39,396 - Pretraga na 46(nizch), nadjeno Elem nizch[$]: char, -1, -1 na liniji 46
+INFO  01:19:39,396 - Pretraga na 47(nizch), nadjeno Elem nizch[$]: char, -1, -1 na liniji 47
+INFO  01:19:39,396 - Pretraga na 48(eol), nadjeno Con eol: char, 10, 0 na liniji 48
+INFO  01:19:39,396 - Pretraga na 49(jedan), nadjeno Var jedan: enum, 3, 1 na liniji 49
+INFO  01:19:39,396 - Pretraga na 49(nizch), nadjeno Elem nizch[$]: char, -1, -1 na liniji 49
+INFO  01:19:39,396 - Pretraga na 50(eol), nadjeno Con eol: char, 10, 0 na liniji 50
+INFO  01:19:39,396 - Pretraga na 51(nizch), nadjeno Elem nizch[$]: char, -1, -1 na liniji 51
+INFO  01:19:39,396 - Pretraga na 51(ord), nadjeno Meth ord: int, 0, 1 na liniji 51
+INFO  01:19:39,423 - Pretraga na 56(a), nadjeno Var a: int, 2, 0 na liniji 56
+INFO  01:19:39,424 - Pretraga na 57(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 57
+INFO  01:19:39,424 - Pretraga na 58(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 58
+INFO  01:19:39,424 - Pretraga na 58(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 58
+INFO  01:19:39,424 - Pretraga na 58(pet), nadjeno Con pet: int, 5, 0 na liniji 58
+INFO  01:19:39,424 - Pretraga na 58(a), nadjeno Var a: int, 2, 0 na liniji 58
+INFO  01:19:39,424 - Pretraga na 58(nula), nadjeno Var nula: enum, 2, 1 na liniji 58
+INFO  01:19:39,424 - Pretraga na 58(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 58
+INFO  01:19:39,424 - Pretraga na 59(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 59
+INFO  01:19:39,424 - Pretraga na 61(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 61
+INFO  01:19:39,424 - Pretraga na 62(bt), nadjeno Var bt: bool, 4, 1 na liniji 62
+INFO  01:19:39,425 - Pretraga na 64(bt), nadjeno Var bt: bool, 4, 1 na liniji 64
+INFO  01:19:39,425 - Pretraga na 64(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 64
+INFO  01:19:39,425 - Pretraga na 64(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 64
+INFO  01:19:39,425 - Pretraga na 65(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 65
+INFO  01:19:39,425 - Pretraga na 65(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 65
+INFO  01:19:39,425 - Pretraga na 66(bodovi), nadjeno Var bodovi: int, 0, 1 na liniji 66
+INFO  01:19:39,425 - =====================================================================
+INFO  01:19:39,579 - Generisanje uspesno zavrseno!

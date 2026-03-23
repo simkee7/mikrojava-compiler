@@ -1,0 +1,75 @@
+INFO  11:43:20,583 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  11:43:20,613 - #2 program
+INFO  11:43:20,613 - #47 Keske
+INFO  11:43:20,613 - #5 const
+INFO  11:43:20,615 - #47 int
+INFO  11:43:20,615 - #47 pi
+INFO  11:43:20,615 - #7 =
+INFO  11:43:20,615 - #45 3
+INFO  11:43:20,615 - #6 ;
+INFO  11:43:20,616 - #47 char
+INFO  11:43:20,617 - #47 carr
+INFO  11:43:20,617 - #9 [
+INFO  11:43:20,617 - #10 ]
+INFO  11:43:20,617 - #6 ;
+INFO  11:43:20,618 - #3 {
+INFO  11:43:20,618 - #14 void
+INFO  11:43:20,620 - #47 main
+INFO  11:43:20,620 - #12 (
+INFO  11:43:20,620 - #13 )
+INFO  11:43:20,621 - #3 {
+INFO  11:43:20,621 - #4 }
+INFO  11:43:20,622 - #4 }
+INFO  11:43:20,625 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       carr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  11:43:20,626 - =====================================================================
+INFO  11:43:20,631 - Hello program na liniji 1
+INFO  11:43:20,631 - =====================================================================
+INFO  11:43:20,631 - Parsiranje uspesno zavrseno!

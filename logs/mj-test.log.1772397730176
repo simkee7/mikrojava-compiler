@@ -1,0 +1,144 @@
+INFO  21:41:33,665 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  21:41:33,715 - #2 program
+INFO  21:41:33,715 - #47 Probni
+INFO  21:41:33,715 - #5 const
+INFO  21:41:33,716 - #47 int
+INFO  21:41:33,716 - #47 pi
+INFO  21:41:33,717 - #7 =
+INFO  21:41:33,717 - #45 3
+INFO  21:41:33,717 - #6 ;
+INFO  21:41:33,719 - #47 int
+INFO  21:41:33,720 - #47 x
+INFO  21:41:33,720 - #8 ,
+INFO  21:41:33,720 - #47 y
+INFO  21:41:33,720 - #9 [
+INFO  21:41:33,720 - #10 ]
+INFO  21:41:33,720 - #6 ;
+INFO  21:41:33,721 - #3 {
+INFO  21:41:33,723 - #14 void
+INFO  21:41:33,724 - #47 main
+INFO  21:41:33,725 - #12 (
+INFO  21:41:33,725 - #13 )
+INFO  21:41:33,725 - #47 int
+INFO  21:41:33,726 - #47 a
+INFO  21:41:33,732 - #8 ,
+INFO  21:41:33,732 - #47 b
+INFO  21:41:33,732 - #6 ;
+INFO  21:41:33,732 - #47 char
+INFO  21:41:33,732 - #47 carr
+INFO  21:41:33,732 - #9 [
+INFO  21:41:33,732 - #10 ]
+INFO  21:41:33,732 - #6 ;
+INFO  21:41:33,733 - #3 {
+INFO  21:41:33,733 - #21 print
+INFO  21:41:33,734 - #12 (
+INFO  21:41:33,734 - #45 1
+INFO  21:41:33,735 - #13 )
+INFO  21:41:33,736 - #6 ;
+INFO  21:41:33,736 - #4 }
+INFO  21:41:33,737 - #4 }
+INFO  21:41:33,743 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_more(
+          VarDecListMore_e(
+          ) [VarDecListMore_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             a
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               b
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclMore_comma]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           carr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_print1(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_n(
+                     1
+                    ) [FactorSub_n]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_print1]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  21:41:33,743 - =====================================================================
+INFO  21:41:33,751 - =====================================================================
+INFO  21:41:33,754 - Generisanje uspesno zavrseno!

@@ -1,0 +1,451 @@
+INFO  16:50:52,976 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  16:50:53,029 - #2 program
+INFO  16:50:53,029 - #47 Probni
+INFO  16:50:53,030 - #5 const
+INFO  16:50:53,032 - #47 int
+INFO  16:50:53,032 - #47 pi
+INFO  16:50:53,033 - #7 =
+INFO  16:50:53,033 - #45 3
+INFO  16:50:53,033 - #6 ;
+INFO  16:50:53,034 - #11 enum
+INFO  16:50:53,034 - #47 Boja
+INFO  16:50:53,034 - #3 {
+INFO  16:50:53,036 - #47 CRVENA
+INFO  16:50:53,037 - #8 ,
+INFO  16:50:53,037 - #47 PLAVA
+INFO  16:50:53,037 - #4 }
+INFO  16:50:53,038 - #3 {
+INFO  16:50:53,040 - #14 void
+INFO  16:50:53,041 - #47 main
+INFO  16:50:53,041 - #12 (
+INFO  16:50:53,042 - #13 )
+INFO  16:50:53,043 - #47 int
+INFO  16:50:53,044 - #47 i
+INFO  16:50:53,045 - #8 ,
+INFO  16:50:53,046 - #47 a
+INFO  16:50:53,046 - #8 ,
+INFO  16:50:53,046 - #47 b
+INFO  16:50:53,047 - #8 ,
+INFO  16:50:53,047 - #47 c
+INFO  16:50:53,047 - #6 ;
+INFO  16:50:53,048 - #3 {
+INFO  16:50:53,049 - #47 i
+INFO  16:50:53,050 - #7 =
+INFO  16:50:53,050 - #45 3
+INFO  16:50:53,051 - #6 ;
+INFO  16:50:53,053 - #15 if
+INFO  16:50:53,053 - #12 (
+INFO  16:50:53,053 - #47 i
+INFO  16:50:53,053 - #30 ==
+INFO  16:50:53,053 - #45 2
+INFO  16:50:53,054 - #26 ||
+INFO  16:50:53,055 - #47 i
+INFO  16:50:53,055 - #33 <=
+INFO  16:50:53,055 - #45 3
+INFO  16:50:53,055 - #13 )
+INFO  16:50:53,055 - #15 if
+INFO  16:50:53,055 - #12 (
+INFO  16:50:53,055 - #47 i
+INFO  16:50:53,055 - #30 ==
+INFO  16:50:53,055 - #45 3
+INFO  16:50:53,055 - #13 )
+INFO  16:50:53,056 - #21 print
+INFO  16:50:53,056 - #12 (
+INFO  16:50:53,056 - #45 5
+INFO  16:50:53,056 - #13 )
+INFO  16:50:53,056 - #6 ;
+INFO  16:50:53,056 - #16 else
+INFO  16:50:53,056 - #21 print
+INFO  16:50:53,057 - #12 (
+INFO  16:50:53,057 - #45 6
+INFO  16:50:53,057 - #13 )
+INFO  16:50:53,057 - #6 ;
+INFO  16:50:53,057 - #16 else
+INFO  16:50:53,058 - #3 {
+INFO  16:50:53,058 - #15 if
+INFO  16:50:53,058 - #12 (
+INFO  16:50:53,058 - #47 i
+INFO  16:50:53,058 - #30 ==
+INFO  16:50:53,058 - #45 3
+INFO  16:50:53,058 - #13 )
+INFO  16:50:53,058 - #21 print
+INFO  16:50:53,058 - #12 (
+INFO  16:50:53,059 - #45 7
+INFO  16:50:53,059 - #13 )
+INFO  16:50:53,059 - #6 ;
+INFO  16:50:53,059 - #16 else
+INFO  16:50:53,059 - #21 print
+INFO  16:50:53,059 - #12 (
+INFO  16:50:53,059 - #45 8
+INFO  16:50:53,059 - #13 )
+INFO  16:50:53,059 - #6 ;
+INFO  16:50:53,059 - #4 }
+INFO  16:50:53,059 - #4 }
+INFO  16:50:53,059 - #4 }
+INFO  16:50:53,069 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_enum(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          Constant_number(
+           3
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    EnumDecList(
+      EnumName(
+       Boja
+      ) [EnumName]
+      EnumDecl_simple(
+       CRVENA
+      ) [EnumDecl_simple]
+      EnumDeclMore_comma(
+        EnumDecl_simple(
+         PLAVA
+        ) [EnumDecl_simple]
+        EnumDeclMore_e(
+        ) [EnumDeclMore_e]
+      ) [EnumDeclMore_comma]
+    ) [EnumDecList]
+  ) [ConVarEnumDecList_enum]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_e(
+        ) [VarDecListMore_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           i
+          ) [VarDecl_var]
+          VarDeclMore_comma(
+            VarDecl_var(
+             a
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               b
+              ) [VarDecl_var]
+              VarDeclMore_comma(
+                VarDecl_var(
+                 c
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclMore_comma]
+            ) [VarDeclMore_comma]
+          ) [VarDeclMore_comma]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_more(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ds(
+            DesignatorStatement_assign(
+              Designator_var(
+               i
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr_add(
+                AddExpr_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         3
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddExpr_term]
+              ) [Expr_add]
+            ) [DesignatorStatement_assign]
+          ) [Statement_ds]
+        ) [StatementList_more]
+        Statement_if(
+          Condition(
+            CondTermList_or(
+              CondTermList_term(
+                CondTerm(
+                  CondFactList_fact(
+                    CondFact_rel(
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_var(
+                                Designator_var(
+                                 i
+                                ) [Designator_var]
+                              ) [FactorSub_var]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                      Relop_eq(
+                      ) [Relop_eq]
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_n(
+                               2
+                              ) [FactorSub_n]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                    ) [CondFact_rel]
+                  ) [CondFactList_fact]
+                ) [CondTerm]
+              ) [CondTermList_term]
+              CondTerm(
+                CondFactList_fact(
+                  CondFact_rel(
+                    AddExpr_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_var(
+                              Designator_var(
+                               i
+                              ) [Designator_var]
+                            ) [FactorSub_var]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddExpr_term]
+                    Relop_le(
+                    ) [Relop_le]
+                    AddExpr_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_n(
+                             3
+                            ) [FactorSub_n]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddExpr_term]
+                  ) [CondFact_rel]
+                ) [CondFactList_fact]
+              ) [CondTerm]
+            ) [CondTermList_or]
+          ) [Condition]
+          Statement_if(
+            Condition(
+              CondTermList_term(
+                CondTerm(
+                  CondFactList_fact(
+                    CondFact_rel(
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_var(
+                                Designator_var(
+                                 i
+                                ) [Designator_var]
+                              ) [FactorSub_var]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                      Relop_eq(
+                      ) [Relop_eq]
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_n(
+                               3
+                              ) [FactorSub_n]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                    ) [CondFact_rel]
+                  ) [CondFactList_fact]
+                ) [CondTerm]
+              ) [CondTermList_term]
+            ) [Condition]
+            Statement_print1(
+              Expr_add(
+                AddExpr_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         5
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddExpr_term]
+              ) [Expr_add]
+            ) [Statement_print1]
+            ElseStmt_yes(
+              Else(
+              ) [Else]
+              Statement_print1(
+                Expr_add(
+                  AddExpr_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           6
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddExpr_term]
+                ) [Expr_add]
+              ) [Statement_print1]
+            ) [ElseStmt_yes]
+          ) [Statement_if]
+          ElseStmt_yes(
+            Else(
+            ) [Else]
+            Statement_stmt(
+              StatementList_more(
+                StatementList_e(
+                ) [StatementList_e]
+                Statement_if(
+                  Condition(
+                    CondTermList_term(
+                      CondTerm(
+                        CondFactList_fact(
+                          CondFact_rel(
+                            AddExpr_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_var(
+                                      Designator_var(
+                                       i
+                                      ) [Designator_var]
+                                    ) [FactorSub_var]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddExpr_term]
+                            Relop_eq(
+                            ) [Relop_eq]
+                            AddExpr_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_n(
+                                     3
+                                    ) [FactorSub_n]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddExpr_term]
+                          ) [CondFact_rel]
+                        ) [CondFactList_fact]
+                      ) [CondTerm]
+                    ) [CondTermList_term]
+                  ) [Condition]
+                  Statement_print1(
+                    Expr_add(
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_n(
+                               7
+                              ) [FactorSub_n]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                    ) [Expr_add]
+                  ) [Statement_print1]
+                  ElseStmt_yes(
+                    Else(
+                    ) [Else]
+                    Statement_print1(
+                      Expr_add(
+                        AddExpr_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FactorSub_n(
+                                 8
+                                ) [FactorSub_n]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddExpr_term]
+                      ) [Expr_add]
+                    ) [Statement_print1]
+                  ) [ElseStmt_yes]
+                ) [Statement_if]
+              ) [StatementList_more]
+            ) [Statement_stmt]
+          ) [ElseStmt_yes]
+        ) [Statement_if]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  16:50:53,069 - =====================================================================
+INFO  16:50:53,096 - Pretraga na 10(i), nadjeno Var i: int, 0, 1 na liniji 10
+INFO  16:50:53,097 - Pretraga na 11(i), nadjeno Var i: int, 0, 1 na liniji 11
+INFO  16:50:53,098 - Pretraga na 11(i), nadjeno Var i: int, 0, 1 na liniji 11
+INFO  16:50:53,098 - Pretraga na 12(i), nadjeno Var i: int, 0, 1 na liniji 12
+INFO  16:50:53,098 - Pretraga na 17(i), nadjeno Var i: int, 0, 1 na liniji 17
+INFO  16:50:53,098 - =====================================================================
+INFO  16:50:53,102 - Generisanje uspesno zavrseno!

@@ -1,0 +1,14 @@
+INFO  11:14:40,616 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  11:14:40,660 - #2 program
+INFO  11:14:40,662 - #47 Keske
+INFO  11:14:40,662 - #47 int
+INFO  11:14:40,663 - #47 c
+INFO  11:14:40,663 - #6 ;
+INFO  11:14:40,664 - #5 const
+INFO  11:14:40,664 - #47 int
+INFO  11:14:40,665 - #47 c
+INFO  11:14:40,665 - #7 =
+INFO  11:14:40,665 - #47 a
+ERROR 11:14:40,665 - 
+Sintaksna greska na liniji 3
+ERROR 11:14:40,666 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 3

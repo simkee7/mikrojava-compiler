@@ -1,0 +1,14 @@
+INFO  19:46:36,681 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  19:46:36,730 - #2 program
+INFO  19:46:36,730 - #47 Probni
+INFO  19:46:36,730 - #5 const
+INFO  19:46:36,731 - #47 int
+INFO  19:46:36,731 - #47 pi
+INFO  19:46:36,732 - #7 =
+INFO  19:46:36,732 - #45 3
+INFO  19:46:36,732 - #6 ;
+INFO  19:46:36,734 - #47 intx
+INFO  19:46:36,734 - #8 ,
+ERROR 19:46:36,735 - 
+Sintaksna greska na liniji 3
+ERROR 19:46:36,735 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 3

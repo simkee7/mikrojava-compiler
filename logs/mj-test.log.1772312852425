@@ -1,0 +1,462 @@
+INFO  22:07:24,351 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\program.mj
+INFO  22:07:24,400 - #2 program
+INFO  22:07:24,400 - #47 Keske
+INFO  22:07:24,400 - #5 const
+INFO  22:07:24,402 - #47 int
+INFO  22:07:24,402 - #47 pi
+INFO  22:07:24,403 - #7 =
+INFO  22:07:24,403 - #45 3
+INFO  22:07:24,403 - #8 ,
+INFO  22:07:24,405 - #47 g
+INFO  22:07:24,405 - #7 =
+INFO  22:07:24,405 - #45 11
+INFO  22:07:24,405 - #6 ;
+INFO  22:07:24,406 - #47 int
+INFO  22:07:24,407 - #47 x
+INFO  22:07:24,408 - #6 ;
+INFO  22:07:24,408 - #47 char
+INFO  22:07:24,410 - #47 carr
+INFO  22:07:24,410 - #9 [
+INFO  22:07:24,410 - #10 ]
+INFO  22:07:24,410 - #6 ;
+INFO  22:07:24,410 - #47 int
+INFO  22:07:24,411 - #47 inte
+INFO  22:07:24,417 - #9 [
+INFO  22:07:24,417 - #10 ]
+INFO  22:07:24,417 - #6 ;
+INFO  22:07:24,417 - #11 enum
+INFO  22:07:24,418 - #47 Dani
+INFO  22:07:24,418 - #3 {
+INFO  22:07:24,419 - #47 PONEDELJAK
+INFO  22:07:24,419 - #8 ,
+INFO  22:07:24,419 - #47 UTORAK
+INFO  22:07:24,419 - #7 =
+INFO  22:07:24,419 - #45 5
+INFO  22:07:24,419 - #8 ,
+INFO  22:07:24,420 - #47 SREDA
+INFO  22:07:24,420 - #4 }
+INFO  22:07:24,421 - #47 Dani
+INFO  22:07:24,422 - #47 d
+INFO  22:07:24,422 - #6 ;
+INFO  22:07:24,422 - #5 const
+INFO  22:07:24,422 - #47 bool
+INFO  22:07:24,422 - #47 r
+INFO  22:07:24,422 - #7 =
+INFO  22:07:24,423 - #46 1
+INFO  22:07:24,423 - #6 ;
+INFO  22:07:24,423 - #47 bool
+INFO  22:07:24,423 - #47 bole
+INFO  22:07:24,423 - #6 ;
+INFO  22:07:24,424 - #3 {
+INFO  22:07:24,424 - #14 void
+INFO  22:07:24,425 - #47 main
+INFO  22:07:24,425 - #12 (
+INFO  22:07:24,425 - #13 )
+INFO  22:07:24,426 - #47 int
+INFO  22:07:24,427 - #47 b
+INFO  22:07:24,427 - #8 ,
+INFO  22:07:24,427 - #47 are
+INFO  22:07:24,427 - #9 [
+INFO  22:07:24,427 - #10 ]
+INFO  22:07:24,427 - #6 ;
+INFO  22:07:24,427 - #3 {
+INFO  22:07:24,427 - #4 }
+INFO  22:07:24,428 - #14 void
+INFO  22:07:24,429 - #47 blabla
+INFO  22:07:24,429 - #12 (
+INFO  22:07:24,429 - #47 int
+INFO  22:07:24,429 - #47 a
+INFO  22:07:24,429 - #8 ,
+INFO  22:07:24,430 - #47 int
+INFO  22:07:24,430 - #47 g
+INFO  22:07:24,430 - #9 [
+INFO  22:07:24,430 - #10 ]
+INFO  22:07:24,430 - #13 )
+INFO  22:07:24,431 - #47 int
+INFO  22:07:24,431 - #47 c
+INFO  22:07:24,432 - #8 ,
+INFO  22:07:24,432 - #47 x
+INFO  22:07:24,432 - #6 ;
+INFO  22:07:24,432 - #3 {
+INFO  22:07:24,432 - #4 }
+INFO  22:07:24,432 - #47 bool
+INFO  22:07:24,432 - #47 bla
+INFO  22:07:24,432 - #12 (
+INFO  22:07:24,432 - #13 )
+INFO  22:07:24,432 - #47 int
+INFO  22:07:24,433 - #47 c
+INFO  22:07:24,433 - #8 ,
+INFO  22:07:24,433 - #47 x
+INFO  22:07:24,433 - #6 ;
+INFO  22:07:24,433 - #3 {
+INFO  22:07:24,433 - #19 return
+INFO  22:07:24,433 - #45 4
+INFO  22:07:24,435 - #6 ;
+INFO  22:07:24,438 - #4 }
+INFO  22:07:24,438 - #47 int
+INFO  22:07:24,438 - #47 bl
+INFO  22:07:24,438 - #12 (
+INFO  22:07:24,438 - #13 )
+INFO  22:07:24,439 - #47 bool
+INFO  22:07:24,439 - #47 prob
+INFO  22:07:24,439 - #6 ;
+INFO  22:07:24,439 - #3 {
+INFO  22:07:24,439 - #19 return
+INFO  22:07:24,439 - #45 4
+INFO  22:07:24,439 - #6 ;
+INFO  22:07:24,439 - #4 }
+INFO  22:07:24,439 - #47 char
+INFO  22:07:24,439 - #47 blc
+INFO  22:07:24,439 - #12 (
+INFO  22:07:24,439 - #13 )
+INFO  22:07:24,440 - #3 {
+INFO  22:07:24,440 - #19 return
+INFO  22:07:24,440 - #45 4
+INFO  22:07:24,440 - #6 ;
+INFO  22:07:24,440 - #4 }
+INFO  22:07:24,440 - #4 }
+INFO  22:07:24,450 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_var(
+        ConVarEnumDecList_enum(
+          ConVarEnumDecList_var(
+            ConVarEnumDecList_var(
+              ConVarEnumDecList_var(
+                ConVarEnumDecList_const(
+                  ConVarEnumDecList_e(
+                  ) [ConVarEnumDecList_e]
+                  ConDecList(
+                    Type(
+                     int
+                    ) [Type]
+                    ConDecl(
+                     pi
+                      Constant_number(
+                       3
+                      ) [Constant_number]
+                    ) [ConDecl]
+                    ConDeclMore_comma(
+                      ConDecl(
+                       g
+                        Constant_number(
+                         11
+                        ) [Constant_number]
+                      ) [ConDecl]
+                      ConDeclMore_e(
+                      ) [ConDeclMore_e]
+                    ) [ConDeclMore_comma]
+                  ) [ConDecList]
+                ) [ConVarEnumDecList_const]
+                VarDecList(
+                  Type(
+                   int
+                  ) [Type]
+                  VarDecl_var(
+                   x
+                  ) [VarDecl_var]
+                  VarDeclMore_e(
+                  ) [VarDeclMore_e]
+                ) [VarDecList]
+              ) [ConVarEnumDecList_var]
+              VarDecList(
+                Type(
+                 char
+                ) [Type]
+                VarDecl_array(
+                 carr
+                ) [VarDecl_array]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDecList]
+            ) [ConVarEnumDecList_var]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_array(
+               inte
+              ) [VarDecl_array]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDecList]
+          ) [ConVarEnumDecList_var]
+          EnumDecList(
+            EnumName(
+             Dani
+            ) [EnumName]
+            EnumDecl_simple(
+             PONEDELJAK
+            ) [EnumDecl_simple]
+            EnumDeclMore_comma(
+              EnumDecl_value(
+               UTORAK
+               5
+              ) [EnumDecl_value]
+              EnumDeclMore_comma(
+                EnumDecl_simple(
+                 SREDA
+                ) [EnumDecl_simple]
+                EnumDeclMore_e(
+                ) [EnumDeclMore_e]
+              ) [EnumDeclMore_comma]
+            ) [EnumDeclMore_comma]
+          ) [EnumDecList]
+        ) [ConVarEnumDecList_enum]
+        VarDecList(
+          Type(
+           Dani
+          ) [Type]
+          VarDecl_var(
+           d
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [ConVarEnumDecList_var]
+      ConDecList(
+        Type(
+         bool
+        ) [Type]
+        ConDecl(
+         r
+          Constant_bool(
+           1
+          ) [Constant_bool]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       bool
+      ) [Type]
+      VarDecl_var(
+       bole
+      ) [VarDecl_var]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_more(
+      MethodDecList_more(
+        MethodDecList_more(
+          MethodDecList_more(
+            MethodDecList_e(
+            ) [MethodDecList_e]
+            MethodDecl(
+              MethodName_void(
+               main
+              ) [MethodName_void]
+              FormParsList_e(
+              ) [FormParsList_e]
+              VarDecListMore_more(
+                VarDecListMore_e(
+                ) [VarDecListMore_e]
+                VarDecList(
+                  Type(
+                   int
+                  ) [Type]
+                  VarDecl_var(
+                   b
+                  ) [VarDecl_var]
+                  VarDeclMore_comma(
+                    VarDecl_array(
+                     are
+                    ) [VarDecl_array]
+                    VarDeclMore_e(
+                    ) [VarDeclMore_e]
+                  ) [VarDeclMore_comma]
+                ) [VarDecList]
+              ) [VarDecListMore_more]
+              StatementList_e(
+              ) [StatementList_e]
+            ) [MethodDecl]
+          ) [MethodDecList_more]
+          MethodDecl(
+            MethodName_void(
+             blabla
+            ) [MethodName_void]
+            FormParsList_type(
+              FormPars_var(
+                Type(
+                 int
+                ) [Type]
+               a
+              ) [FormPars_var]
+              FormParsMore_comma(
+                FormPars_array(
+                  Type(
+                   int
+                  ) [Type]
+                 g
+                ) [FormPars_array]
+                FormParsMore_e(
+                ) [FormParsMore_e]
+              ) [FormParsMore_comma]
+            ) [FormParsList_type]
+            VarDecListMore_more(
+              VarDecListMore_e(
+              ) [VarDecListMore_e]
+              VarDecList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_var(
+                 c
+                ) [VarDecl_var]
+                VarDeclMore_comma(
+                  VarDecl_var(
+                   x
+                  ) [VarDecl_var]
+                  VarDeclMore_e(
+                  ) [VarDeclMore_e]
+                ) [VarDeclMore_comma]
+              ) [VarDecList]
+            ) [VarDecListMore_more]
+            StatementList_e(
+            ) [StatementList_e]
+          ) [MethodDecl]
+        ) [MethodDecList_more]
+        MethodDecl(
+          MethodName_type(
+            Type(
+             bool
+            ) [Type]
+           bla
+          ) [MethodName_type]
+          FormParsList_e(
+          ) [FormParsList_e]
+          VarDecListMore_more(
+            VarDecListMore_e(
+            ) [VarDecListMore_e]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_var(
+               c
+              ) [VarDecl_var]
+              VarDeclMore_comma(
+                VarDecl_var(
+                 x
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclMore_comma]
+            ) [VarDecList]
+          ) [VarDecListMore_more]
+          StatementList_more(
+            StatementList_e(
+            ) [StatementList_e]
+            Statement_return2(
+              Expr_add(
+                AddExpr_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         4
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddExpr_term]
+              ) [Expr_add]
+            ) [Statement_return2]
+          ) [StatementList_more]
+        ) [MethodDecl]
+      ) [MethodDecList_more]
+      MethodDecl(
+        MethodName_type(
+          Type(
+           int
+          ) [Type]
+         bl
+        ) [MethodName_type]
+        FormParsList_e(
+        ) [FormParsList_e]
+        VarDecListMore_more(
+          VarDecListMore_e(
+          ) [VarDecListMore_e]
+          VarDecList(
+            Type(
+             bool
+            ) [Type]
+            VarDecl_var(
+             prob
+            ) [VarDecl_var]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        StatementList_more(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_return2(
+            Expr_add(
+              AddExpr_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       4
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddExpr_term]
+            ) [Expr_add]
+          ) [Statement_return2]
+        ) [StatementList_more]
+      ) [MethodDecl]
+    ) [MethodDecList_more]
+    MethodDecl(
+      MethodName_type(
+        Type(
+         char
+        ) [Type]
+       blc
+      ) [MethodName_type]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_e(
+      ) [VarDecListMore_e]
+      StatementList_more(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_return2(
+          Expr_add(
+            AddExpr_term(
+              Term(
+                MulopFactorList_factor(
+                  Factor(
+                    Unary_e(
+                    ) [Unary_e]
+                    FactorSub_n(
+                     4
+                    ) [FactorSub_n]
+                  ) [Factor]
+                ) [MulopFactorList_factor]
+              ) [Term]
+            ) [AddExpr_term]
+          ) [Expr_add]
+        ) [Statement_return2]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  22:07:24,450 - =====================================================================
+ERROR 22:07:24,457 - Deogodio se nevalidan return unutar metode: bla na liniji 2
+ERROR 22:07:24,458 - Deogodio se nevalidan return unutar metode: blc na liniji 2
+INFO  22:07:24,458 - =====================================================================
+ERROR 22:07:24,458 - Parsiranje NIJE uspesno!

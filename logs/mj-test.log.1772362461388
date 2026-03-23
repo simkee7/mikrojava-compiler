@@ -1,0 +1,319 @@
+INFO  11:53:06,934 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  11:53:06,982 - #2 program
+INFO  11:53:06,982 - #47 Probni
+INFO  11:53:06,982 - #5 const
+INFO  11:53:06,983 - #47 int
+INFO  11:53:06,984 - #47 size
+INFO  11:53:06,984 - #7 =
+INFO  11:53:06,985 - #45 10
+INFO  11:53:06,985 - #6 ;
+INFO  11:53:06,986 - #47 int
+INFO  11:53:06,987 - #47 pos
+INFO  11:53:06,987 - #9 [
+INFO  11:53:06,988 - #10 ]
+INFO  11:53:06,988 - #6 ;
+INFO  11:53:06,988 - #3 {
+INFO  11:53:06,989 - #14 void
+INFO  11:53:06,990 - #47 main
+INFO  11:53:06,990 - #12 (
+INFO  11:53:06,991 - #13 )
+INFO  11:53:06,992 - #47 int
+INFO  11:53:06,993 - #47 x
+INFO  11:53:06,993 - #8 ,
+INFO  11:53:06,993 - #47 i
+INFO  11:53:06,994 - #6 ;
+INFO  11:53:06,994 - #47 char
+INFO  11:53:06,995 - #47 x
+INFO  11:53:06,995 - #6 ;
+INFO  11:53:06,995 - #3 {
+INFO  11:53:06,995 - #47 x
+INFO  11:53:06,995 - #44 .
+INFO  11:53:06,995 - #47 i
+INFO  11:53:06,996 - #7 =
+INFO  11:53:06,996 - #45 1
+INFO  11:53:06,998 - #6 ;
+INFO  11:53:07,000 - #47 pos
+INFO  11:53:07,000 - #7 =
+INFO  11:53:07,000 - #29 new
+INFO  11:53:07,000 - #47 int
+INFO  11:53:07,000 - #9 [
+INFO  11:53:07,000 - #47 size
+INFO  11:53:07,001 - #10 ]
+INFO  11:53:07,001 - #6 ;
+INFO  11:53:07,001 - #47 i
+INFO  11:53:07,001 - #7 =
+INFO  11:53:07,001 - #45 0
+INFO  11:53:07,001 - #6 ;
+INFO  11:53:07,001 - #47 while
+INFO  11:53:07,001 - #12 (
+INFO  11:53:07,001 - #47 i
+INFO  11:53:07,002 - #32 <
+INFO  11:53:07,002 - #47 size
+INFO  11:53:07,003 - #13 )
+ERROR 11:53:07,006 - 
+Sintaksna greska na liniji 9
+INFO  11:53:07,006 - #3 {
+INFO  11:53:07,006 - #47 pos
+INFO  11:53:07,006 - #9 [
+INFO  11:53:07,007 - #47 i
+INFO  11:53:07,007 - #10 ]
+INFO  11:53:07,007 - #7 =
+INFO  11:53:07,008 - #45 0
+INFO  11:53:07,008 - #6 ;
+INFO  11:53:07,008 - #47 i
+INFO  11:53:07,008 - #43 ++
+INFO  11:53:07,008 - #6 ;
+ERROR 11:53:07,013 - Oporavak od greske u DS. Linija: 28
+INFO  11:53:07,014 - #4 }
+INFO  11:53:07,014 - #20 read
+ERROR 11:53:07,014 - 
+Sintaksna greska na liniji 14
+INFO  11:53:07,015 - #12 (
+INFO  11:53:07,015 - #47 x
+INFO  11:53:07,015 - #13 )
+INFO  11:53:07,015 - #6 ;
+INFO  11:53:07,015 - #47 while
+INFO  11:53:07,015 - #12 (
+INFO  11:53:07,015 - #47 x
+ERROR 11:53:07,015 - Oporavak od greske u DS. Linija: 28
+INFO  11:53:07,015 - #35 >=
+INFO  11:53:07,015 - #45 0
+INFO  11:53:07,016 - #13 )
+ERROR 11:53:07,016 - 
+Sintaksna greska na liniji 15
+INFO  11:53:07,016 - #3 {
+INFO  11:53:07,017 - #15 if
+INFO  11:53:07,017 - #12 (
+INFO  11:53:07,017 - #47 x
+INFO  11:53:07,017 - #32 <
+INFO  11:53:07,017 - #47 size
+INFO  11:53:07,017 - #13 )
+INFO  11:53:07,017 - #3 {
+INFO  11:53:07,017 - #47 pos
+INFO  11:53:07,017 - #9 [
+INFO  11:53:07,018 - #47 x
+INFO  11:53:07,018 - #10 ]
+INFO  11:53:07,018 - #43 ++
+INFO  11:53:07,018 - #6 ;
+INFO  11:53:07,018 - #4 }
+INFO  11:53:07,018 - #20 read
+INFO  11:53:07,018 - #12 (
+INFO  11:53:07,018 - #47 x
+INFO  11:53:07,019 - #13 )
+INFO  11:53:07,019 - #6 ;
+INFO  11:53:07,019 - #4 }
+INFO  11:53:07,019 - #4 }
+ERROR 11:53:07,019 - Oporavak od greske u DS. Linija: 28
+INFO  11:53:07,027 - Program(
+  ProgramName(
+   Probni
+  ) [ProgramName]
+  ConVarEnumDecList_var(
+    ConVarEnumDecList_const(
+      ConVarEnumDecList_e(
+      ) [ConVarEnumDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         size
+          Constant_number(
+           10
+          ) [Constant_number]
+        ) [ConDecl]
+        ConDeclMore_e(
+        ) [ConDeclMore_e]
+      ) [ConDecList]
+    ) [ConVarEnumDecList_const]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_array(
+       pos
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDecList]
+  ) [ConVarEnumDecList_var]
+  MethodDecList_more(
+    MethodDecList_e(
+    ) [MethodDecList_e]
+    MethodDecl(
+      MethodName_void(
+       main
+      ) [MethodName_void]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDecListMore_more(
+        VarDecListMore_more(
+          VarDecListMore_e(
+          ) [VarDecListMore_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             x
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               i
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclMore_comma]
+          ) [VarDecList]
+        ) [VarDecListMore_more]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_var(
+           x
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDecList]
+      ) [VarDecListMore_more]
+      StatementList_more(
+        StatementList_more(
+          StatementList_more(
+            StatementList_more(
+              StatementList_more(
+                StatementList_more(
+                  StatementList_more(
+                    StatementList_e(
+                    ) [StatementList_e]
+                    Statement_ds(
+                      DesignatorStatement_assign(
+                        Designator_enum(
+                         x
+                         i
+                        ) [Designator_enum]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_add(
+                          AddExpr_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_n(
+                                   1
+                                  ) [FactorSub_n]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddExpr_term]
+                        ) [Expr_add]
+                      ) [DesignatorStatement_assign]
+                    ) [Statement_ds]
+                  ) [StatementList_more]
+                  Statement_ds(
+                    DesignatorStatement_assign(
+                      Designator_var(
+                       pos
+                      ) [Designator_var]
+                      Assignop(
+                      ) [Assignop]
+                      Expr_add(
+                        AddExpr_term(
+                          Term(
+                            MulopFactorList_factor(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FactorSub_new_array(
+                                  Type(
+                                   int
+                                  ) [Type]
+                                  Expr_add(
+                                    AddExpr_term(
+                                      Term(
+                                        MulopFactorList_factor(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FactorSub_var(
+                                              Designator_var(
+                                               size
+                                              ) [Designator_var]
+                                            ) [FactorSub_var]
+                                          ) [Factor]
+                                        ) [MulopFactorList_factor]
+                                      ) [Term]
+                                    ) [AddExpr_term]
+                                  ) [Expr_add]
+                                ) [FactorSub_new_array]
+                              ) [Factor]
+                            ) [MulopFactorList_factor]
+                          ) [Term]
+                        ) [AddExpr_term]
+                      ) [Expr_add]
+                    ) [DesignatorStatement_assign]
+                  ) [Statement_ds]
+                ) [StatementList_more]
+                Statement_ds(
+                  DesignatorStatement_assign(
+                    Designator_var(
+                     i
+                    ) [Designator_var]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_add(
+                      AddExpr_term(
+                        Term(
+                          MulopFactorList_factor(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_n(
+                               0
+                              ) [FactorSub_n]
+                            ) [Factor]
+                          ) [MulopFactorList_factor]
+                        ) [Term]
+                      ) [AddExpr_term]
+                    ) [Expr_add]
+                  ) [DesignatorStatement_assign]
+                ) [Statement_ds]
+              ) [StatementList_more]
+              Statement_ds(
+                DesignatorStatement_error(
+                ) [DesignatorStatement_error]
+              ) [Statement_ds]
+            ) [StatementList_more]
+            Statement_ds(
+              DesignatorStatement_inc(
+                Designator_var(
+                 i
+                ) [Designator_var]
+              ) [DesignatorStatement_inc]
+            ) [Statement_ds]
+          ) [StatementList_more]
+          Statement_ds(
+            DesignatorStatement_error(
+            ) [DesignatorStatement_error]
+          ) [Statement_ds]
+        ) [StatementList_more]
+        Statement_ds(
+          DesignatorStatement_error(
+          ) [DesignatorStatement_error]
+        ) [Statement_ds]
+      ) [StatementList_more]
+    ) [MethodDecl]
+  ) [MethodDecList_more]
+) [Program]
+INFO  11:53:07,028 - =====================================================================
+ERROR 11:53:07,035 - Dvostruka definicija promenljive: x na liniji 5
+ERROR 11:53:07,035 - Levi deo mora biti tip enum: x na liniji 6
+ERROR 11:53:07,036 - Neadekvatna dodela vrednosti u promenljivu: noObj na liniji 6
+INFO  11:53:07,054 - Pretraga na 7(pos), nadjeno Var pos: Arr of int, 0, 0 na liniji 7
+INFO  11:53:07,054 - Pretraga na 7(size), nadjeno Con size: int, 10, 0 na liniji 7
+INFO  11:53:07,054 - Pretraga na 8(i), nadjeno Var i: int, 1, 1 na liniji 8
+INFO  11:53:07,054 - Pretraga na 11(i), nadjeno Var i: int, 1, 1 na liniji 11
+INFO  11:53:07,054 - =====================================================================
+ERROR 11:53:07,055 - Parsiranje NIJE uspesno!

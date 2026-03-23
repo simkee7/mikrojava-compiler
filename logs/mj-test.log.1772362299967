@@ -1,0 +1,5 @@
+INFO  11:51:27,915 - Compiling source file: C:\Users\PC\eclipse-workspace\MJCompilerMoj\test\probni.mj
+INFO  11:51:27,992 - #47 class
+ERROR 11:51:27,992 - 
+Sintaksna greska na liniji 1
+ERROR 11:51:27,992 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 1
